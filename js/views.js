@@ -490,7 +490,7 @@
       var meta = done ?
         '<span class="pm-meta"><span class="pm-star">⭐</span>' + rec.best + " 分</span>" :
         '<span class="pm-meta">+' + ls.xp + " XP</span>";
-      if (state === "current") meta += '<span class="chip chip-red pm-go">开始</span>';
+      if (state === "current") meta += '<span class="chip chip-jade pm-go">开始</span>';
       var inner = state === "locked" ? icon("lock") : (state === "done" ? "⭐" : icon("play"));
       var click = state === "locked" ? ' data-action="locked"' : ' data-link="#/learn/' + ls.id + '"';
       return '<div class="pm-row ' + side + '">' +

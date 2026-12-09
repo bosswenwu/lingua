@@ -100,10 +100,11 @@
 
   /* 摘要口径总量（与 data/summary.json 一致，不随当前已加载数据波动） */
   function summaryTotals() {
-    var out = { lessons: 0, words: 0, exercises: 0 };
+    var out = { lessons: 0, words: 0, exercises: 0, languages: 0 };
     LANG_ORDER.forEach(function (code) {
       var t = SUMMARY_TOTAL[code];
       if (!t) return;
+      out.languages++;
       out.lessons += t.lessons; out.words += t.words; out.exercises += t.exercises;
     });
     return out;
