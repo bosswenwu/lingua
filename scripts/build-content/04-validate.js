@@ -51,7 +51,15 @@ function contains(term, text) {
   if (!text) return false;
   if (/^[A-Za-z' -]+$/.test(term)) {
     const re = new RegExp("(^|[^A-Za-z])" + term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^A-Za-z]|$)", "i");
-    return re.test(text);
+    if (re.test(text)) return true;
+    /* 词根兜底：允许规则变形（shoe→shoes、supervise→supervises、class→classes）。
+       归一化去尾缀后再比，避免生成端允许变形而校验端误杀 */
+    const norm = w => w.toLowerCase().replace(/(ies|ied)$/g, "y").replace(/(es|s|ed|ing)$/g, "").replace(/e$/g, "");
+    const tn = norm(term.replace(/[^A-Za-z]/g, ""));
+    if (tn.length >= 3) {
+      return text.toLowerCase().split(/[^a-z]+/).some(w => w && norm(w) === tn);
+    }
+    return false;
   }
   return text.indexOf(term) >= 0;
 }

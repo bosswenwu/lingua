@@ -18,13 +18,30 @@ const BATCH = 20;
 const CACHE_FILE = path.join(U.RAW, "build", "genex-cache.json");
 const OV_FILE = path.join(__dirname, "overrides", "en-genex.json");
 
-/* 敏感词黑名单（与 09 同思路） */
-const BAD = /(fuck|shit|bitch|nigger|asshole|dick|whore|slut|rape|naked|sex|porn|beer|wine|vodka|whisky|drunk|cigarette|cigar|kill|murder|gun|blood)/i;
+/* 敏感词黑名单（例句正文禁含；\b 词边界，避免 scrape 误含 rape 被误杀） */
+const BAD = /\b(fuck|shit|bitch|nigger|asshole|dick|whore|slut|rape|naked|porn|beer|wine|vodka|whisky|drunk|cigarette|cigar|gun|blood)\b/i;
+/* 这几个词本身面向初中生不造句（释义/分级保留，例句宁缺毋滥） */
+const SKIP = new Set(["sex", "sexual", "condom", "murder", "hell"]);
 
+/* 词根匹配：允许 shoes/rises/indicates/tears 等规则变形；不规则变形由 BAD 之外
+   的兜底（词首 4 字符前缀 + 长度差 ≤3）覆盖，避免 rose/risen 这类误拒 */
+function stem(w) {
+  return w.toLowerCase().replace(/[^a-z]/g, "")
+    .replace(/(ies|ves)$/, "y").replace(/(es|s|ed|ing)$/, "");
+}
 function containsTerm(term, text) {
   if (!text) return false;
-  const re = new RegExp("(^|[^A-Za-z])" + term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^A-Za-z]|$)", "i");
-  return re.test(text);
+  const t = term.toLowerCase();
+  if (new RegExp("(^|[^A-Za-z])" + term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^A-Za-z]|$)", "i").test(text)) return true;
+  const words = text.toLowerCase().split(/[^a-z']+/).filter(Boolean);
+  const ts = stem(t);
+  return words.some(w => {
+    const ws = stem(w.replace(/'/g, ""));
+    if (ws === ts && ts.length >= 3) return true;
+    /* 不规则变形兜底：前 4 字符一致且长度接近（rise→rose/risen、grind→ground） */
+    return t.length >= 4 && w.length >= 4 &&
+      w.slice(0, 4) === t.slice(0, 4) && Math.abs(w.length - t.length) <= 3;
+  });
 }
 function wordCount(s) { return s.trim().split(/\s+/).length; }
 
@@ -75,12 +92,25 @@ async function main() {
       }
     }
   }
-  /* 同词去重 */
+  /* 同词去重；SKIP 词不生成（面向初中生不合适） */
   const seen = new Set();
-  const list = targets.filter(w => (seen.has(w.t) ? false : (seen.add(w.t), true)));
-  U.log("无例句词（去重后）：" + list.length);
+  const list = targets.filter(w => (seen.has(w.t) ? false : (seen.add(w.t), true)))
+    .filter(w => !SKIP.has(w.t.toLowerCase()));
+  U.log("无例句词（去重后）：" + list.length + "（跳过敏感词 " + SKIP.size + " 个）");
 
   const cache = fs.existsSync(CACHE_FILE) ? JSON.parse(U.readText(CACHE_FILE)) : {};
+
+  /* 先用新自检规则复审缓存里被拒的例句（匹配规则曾把复数/变形误拒），翻案免再烧钱 */
+  let rehab = 0;
+  for (const w of list) {
+    const c = cache[w.t];
+    if (c && c.en && c.zh && c.rej) {
+      const ok = containsTerm(w.t, c.en) && wordCount(c.en) <= 16 && !BAD.test(c.en) && /[\u4e00-\u9fff]/.test(c.zh);
+      if (ok) { delete c.rej; rehab++; }
+    }
+  }
+  if (rehab) U.writeJson(CACHE_FILE, cache, false);
+  U.log("缓存翻案（新匹配规则复审通过）：" + rehab);
 
   const need = list.filter(w => {
     const c = cache[w.t];
@@ -106,7 +136,7 @@ async function main() {
             if (!(idx >= 0 && idx < batch.length)) continue;
             const w = batch[idx];
             const en = String(o.en || "").trim(), zh = String(o.zh || "").trim();
-            const ok = en && zh && containsTerm(w.t, en) && wordCount(en) <= 16 && !BAD.test(en) && /[\u4e00-\u9fff]/.test(zh);
+            const ok = en && zh && !SKIP.has(w.t.toLowerCase()) && containsTerm(w.t, en) && wordCount(en) <= 16 && !BAD.test(en) && /[\u4e00-\u9fff]/.test(zh);
             if (ok) cache[w.t] = { en, zh };
             else { cache[w.t] = { en: en || "", zh: zh || "", rej: "自检未过" }; rej++; }
           }

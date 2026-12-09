@@ -36,7 +36,7 @@
 | 28 | ridge | /rˈɪdʒ/ | 山脊；岭 | We walked along the mountain ridge together. ／ 我们一起沿着山脊走。 | 待复核 |
 | 29 | describe | /dɪskrˈaɪb/ | 描述；形容 | I can't really describe it. ／ 我不知道该怎么形容。 | 待复核 |
 | 30 | eye | /ˈaɪ/ | 眼睛；目光 | I opened an eye. ／ 我睁开一只眼睛。 | 待复核 |
-| 31 | devote | /dɪvˈoʊt/ | 奉献；致力于 | （无） | 对 |
+| 31 | devote | /dɪvˈoʊt/ | 奉献；致力于 | She devotes her free time to helping classmates. ／ 她把空闲时间用来帮助同学。 | 对 |
 | 32 | gear | /ɡˈɪr/ | 齿轮；装备 | I put my sports gear in the school bag. ／ 我把运动装备放进书包里。 | 待复核 |
 | 33 | faction | /fˈækʃən/ | 派系；小集团 | Our class has no small faction. ／ 我们班没有小派系。 | 对 |
 | 34 | fact | /fˈækt/ | 事实；实际 | In fact she lied. ／ 事实上，她撒谎了。 | 待复核 |
@@ -69,7 +69,7 @@
 | 61 | ourselves | /aʊərsˈɛlvz/ | 我们自己；我们亲自 | We did it ourselves. ／ 我们自己做的。 | 待复核 |
 | 62 | independence | /ˌɪndɪpˈɛndəns/ | 独立；自主 | India gained independence from Britain in 1947. ／ 印度于1947年脱离英国获得独立。 | 待复核 |
 | 63 | injury | /ˈɪndʒəriː/ | 伤害；损伤 | The doctor treated her injury. ／ 医生把她的伤治好了。 | 待复核 |
-| 64 | incorporate | /ˌɪnkˈɔːrpərˌeɪt/ | 包含；合并 | （无） | 待复核 |
+| 64 | incorporate | /ˌɪnkˈɔːrpərˌeɪt/ | 包含；合并 | The new plan incorporates ideas from all students. ／ 新计划包含了所有学生的想法。 | 待复核 |
 | 65 | float | /flˈoʊt/ | 漂浮；飘浮 | He was the first man to float in space. ／ 他是世上第一个在太空中飘浮的人。 | 待复核 |
 | 66 | smoking | /smˈoʊkɪŋ/ | 吸烟；抽烟 | Stop smoking. ／ 别再吸烟了。 | 待复核 |
 | 67 | equal | /ˈiːkwəl/ | 平等的；相等的 | All people are equal. ／ 所有人都是平等的。 | 错（复核改：相等的；平等的） |
