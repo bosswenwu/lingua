@@ -104,8 +104,9 @@
     prepare(page, r.arg).then(function () {
       if (token !== navSeq) return;   // 已被更新的导航取代
       paintPage(page, r.arg, user);
-    }).catch(function () {
+    }).catch(function (e) {
       if (token !== navSeq) return;
+      if (window.console && console.error) console.error("[lingua] 页面渲染失败：", e && (e.stack || e.message) || e);
       showLoadError();
     });
   }
@@ -185,6 +186,26 @@
   /* ======================================================================
      学习会话
      ====================================================================== */
+  /* 确定性洗牌：以课 id 为种子，同一课每次进入题序一致（多邻国式稳定体验） */
+  function seedShuffle(arr, seedStr) {
+    var s = 2166136261;
+    for (var k = 0; k < seedStr.length; k++) { s ^= seedStr.charCodeAt(k); s = (s * 16777619) >>> 0; }
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      s = (s * 1664525 + 1013904223) >>> 0;
+      var j = s % (i + 1);
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function countWords(s) { return String(s || "").trim().split(/\s+/).filter(Boolean).length; }
+  function exOf(v) {
+    var e = v && v.ex;
+    if (!e) return null;
+    if (typeof e === "string") return { t: e, tr: "" };
+    return e[0] || null;
+  }
+
   function buildSession(lessonId) {
     var info = DATA.lessonOf(lessonId);
     if (!info) return null;
@@ -221,6 +242,33 @@
       listening: (l.listening || []).length ? (l.listening || []).slice() : gen.listening,
       speaking: (l.speaking || []).length ? (l.speaking || []).slice() : gen.speaking
     };
+    /* 多邻国式题型（仅英语）：词义配对 + 点词组句，按课种子确定性生成 */
+    if (info.lang.code === "en") {
+      var vp = [];
+      (l.vocab || []).forEach(function (v) {
+        if (v.m && vp.length < 4 && !vp.some(function (x) { return x.m === v.m; })) vp.push(v);
+      });
+      if (vp.length === 4) {
+        var matchItem = { type: "match", point: "词义配对", pairs: vp.map(function (v) { return { t: v.t, m: v.m }; }) };
+        matchItem.right = seedShuffle([0, 1, 2, 3], lessonId + "#match");
+        grammarItems.unshift(matchItem);
+      }
+      var sents = [], sSeen = {};
+      (l.listening || []).forEach(function (li) {
+        if (li && li.text && li.tr && countWords(li.text) >= 4 && countWords(li.text) <= 10 && !sSeen[li.text]) { sSeen[li.text] = 1; sents.push({ t: li.text, tr: li.tr }); }
+      });
+      (l.vocab || []).forEach(function (v) {
+        if (sents.length >= 2) return;
+        var e = exOf(v);
+        if (e && e.tr && countWords(e.t) >= 4 && countWords(e.t) <= 10 && !sSeen[e.t]) { sSeen[e.t] = 1; sents.push(e); }
+      });
+      sents.slice(0, 2).forEach(function (s, i) {
+        var tokens = s.t.trim().split(/\s+/);
+        var words = seedShuffle(tokens, lessonId + "#order" + i);
+        if (words.join(" ") === tokens.join(" ") && tokens.length > 1) words = words.slice(1).concat(words.slice(0, 1));
+        grammarItems.push({ type: "order", point: "组句", q: s.tr, words: words, answer: tokens, answerText: s.t });
+      });
+    }
     var total = {}, pending = {}, done = {}, correct = {};
     DATA.MODES.forEach(function (m) {
       total[m.key] = items[m.key].length;
@@ -304,7 +352,7 @@
           stage = LC.revealed ? Views.stageVocabRevealed(vctx) : Views.stageVocab(vctx);
         }
       }
-      else if (mode === "grammar") { ctx.label = LC.grammarLabel; stage = Views.stageGrammar(ctx, LC.answering && LC.answering.mode === mode ? LC.answering : null); }
+      else if (mode === "grammar") { ctx.label = LC.grammarLabel; ctx.match = LC.matchState; ctx.order = LC.orderState; stage = Views.stageGrammar(ctx, LC.answering && LC.answering.mode === mode ? LC.answering : null); }
       else if (mode === "listening") stage = Views.stageListening(ctx, LC.revealed, LC.answering && LC.answering.mode === mode ? LC.answering : null, LC.dictate);
       else stage = Views.stageSpeaking(ctx, LC.speakFx || "");
     }
@@ -346,6 +394,8 @@
     LC.answering = null;
     LC.revealed = false;
     LC.dictate = { active: false, result: null, draft: "" };
+    LC.matchState = null;
+    LC.orderState = null;
     if (allDone()) return finishLesson(a.mode);
     questPulse();
     paintLesson();
@@ -443,6 +493,69 @@
   function handleVocabQuizContinue() {
     if (!LC.quizFb) return;
     commitVocabStep(LC.quizFb.correct);
+  }
+
+  /* ---- 词义配对（多邻国式） ---- */
+  function handleMatchPick(side, idx) {
+    if (!LC || LC.answering) return;
+    var cur = LC.pending.grammar[0];
+    var item = LC.items.grammar[cur];
+    if (!item || item.type !== "match") return;
+    if (!LC.matchState) LC.matchState = { matched: {}, pickT: -1, wrong: null };
+    var st = LC.matchState;
+    if (st.matched[idx]) return;
+    if (side === "t") { st.pickT = st.pickT === idx ? -1 : idx; st.wrong = null; paintLesson(); return; }
+    if (st.pickT < 0) { toast("先点左边的单词", ""); return; }
+    if (item.pairs[st.pickT].m === item.pairs[idx].m) {
+      st.matched[st.pickT] = true; st.matched[idx] = true;
+      st.pickT = -1; st.wrong = null;
+    } else {
+      st.wrong = { side: "m", i: idx };
+    }
+    paintLesson();
+  }
+  function handleMatchDone() {
+    if (!LC || LC.answering) return;
+    var cur = LC.pending.grammar[0];
+    var item = LC.items.grammar[cur];
+    if (!item || item.type !== "match") return;
+    LC.answering = { mode: "grammar", idx: LC.done.grammar, item: item, correct: true, isLast: LC.pending.grammar.length === 1 };
+    handleContinue();
+  }
+
+  /* ---- 点词组句（多邻国式） ---- */
+  function ensureOrderState() {
+    if (!LC.orderState) LC.orderState = { picked: [], fb: null };
+    return LC.orderState;
+  }
+  function handleOrderPick(idx) {
+    if (!LC || LC.answering) return;
+    var st = ensureOrderState();
+    if (st.fb || st.picked.indexOf(idx) >= 0) return;
+    st.picked.push(idx);
+    paintLesson();
+  }
+  function handleOrderUnpick(slot) {
+    if (!LC || LC.answering) return;
+    var st = ensureOrderState();
+    if (st.fb) return;
+    st.picked.splice(slot, 1);
+    paintLesson();
+  }
+  function handleOrderCheck() {
+    if (!LC || LC.answering) return;
+    var cur = LC.pending.grammar[0];
+    var item = LC.items.grammar[cur];
+    if (!item || item.type !== "order") return;
+    var st = ensureOrderState();
+    if (st.picked.length !== item.words.length) { toast("先把所有词块用完", "bad"); return; }
+    var correct = st.picked.every(function (wi, slot) { return item.words[wi] === item.answer[slot]; });
+    st.fb = { correct: correct, isLast: LC.pending.grammar.length === 1 };
+    LC.answering = { mode: "grammar", idx: LC.done.grammar, item: item, correct: correct };
+    var p = Store.progress();
+    Store.recordSkill(p, "grammar", correct);
+    Store.saveProgress(p);
+    paintLesson();
   }
 
   /* ---- 拼写题（键盘输入） ---- */
@@ -898,6 +1011,11 @@
       case "answer": if (LC) handleAnswer(+act.getAttribute("data-opt")); break;
       case "spell-submit": submitSpell(); break;
       case "spell-giveup": giveUpSpell(); break;
+      case "match-pick": handleMatchPick(act.getAttribute("data-side"), parseInt(act.getAttribute("data-idx"), 10)); break;
+      case "match-done": handleMatchDone(); break;
+      case "order-pick": handleOrderPick(parseInt(act.getAttribute("data-idx"), 10)); break;
+      case "order-unpick": handleOrderUnpick(parseInt(act.getAttribute("data-slot"), 10)); break;
+      case "order-check": handleOrderCheck(); break;
       case "continue": if (LC) handleContinue(); break;
       case "play": playAudio(1); break;
       case "play-slow": playAudio(0.65); break;

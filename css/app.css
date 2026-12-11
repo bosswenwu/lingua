@@ -811,6 +811,36 @@ ul{margin:0;padding:0;list-style:none}
    P0：路径地图 / 红心 / 星币商店 / 每日任务 / 游客态
    ========================================================================== */
 
+/* ---- 多邻国式题型：词义配对 / 点词组句 ---- */
+.match-grid{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.match-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match-cell{
+  border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--surface);
+  padding:13px 14px;font-size:var(--fs-base);cursor:pointer;user-select:none;
+  transition:border-color .12s ease,background .12s ease,transform .12s ease;
+}
+.match-cell:hover{border-color:var(--mint)}
+.match-cell.picked{border-color:var(--mint);background:rgba(46,158,123,.07);box-shadow:0 2px 8px rgba(46,158,123,.14)}
+.match-cell.matched{opacity:.38;cursor:default;border-color:var(--jade);background:rgba(31,160,126,.06);pointer-events:none}
+.match-cell.wrong{border-color:var(--vermilion);background:rgba(224,72,60,.06);animation:matchShake .3s ease}
+@keyframes matchShake{0%,100%{transform:translateX(0)}30%{transform:translateX(-4px)}60%{transform:translateX(4px)}}
+
+.order-slots{
+  min-height:56px;border:1.5px dashed var(--line);border-radius:var(--r-md);
+  background:var(--surface-2);padding:9px;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;
+}
+.order-pool{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;padding:4px 0}
+.order-slot{display:inline-flex}
+.order-slot.ghost{width:0}
+.order-chip{
+  border:1.5px solid var(--line);border-radius:var(--r-sm);background:var(--surface);
+  padding:9px 13px;font-size:var(--fs-base);font-family:inherit;color:var(--text);cursor:pointer;
+  transition:border-color .12s ease,background .12s ease,transform .1s ease;
+}
+.order-chip:hover{border-color:var(--mint);transform:translateY(-1px)}
+.order-chip.picked{border-color:var(--mint);background:rgba(46,158,123,.08)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;pointer-events:none}
+
 /* ---- 顶栏金币 ---- */
 .pill-coin{color:inherit}
 .pill-coin:hover{border-color:var(--gold)}

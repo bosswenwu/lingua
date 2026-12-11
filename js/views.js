@@ -1024,6 +1024,8 @@
   function stageGrammar(ctx, fb) {
     var d = ctx.item;
     if (d.type === "spell") return stageSpelling(ctx, fb);
+    if (d.type === "match") return stageMatch(ctx);
+    if (d.type === "order") return stageOrder(ctx);
     var name = ctx.label || "语法练习";
     return '<div class="stage-head"><h2>' + name + '</h2><span class="sh-step">' + (ctx.idx + 1) + " / " + ctx.total + "</span></div>" +
       '<div class="quiz-q">' + esc(d.q) + "</div>" +
@@ -1050,6 +1052,69 @@
       '<div class="quiz-sub">' + esc(d.point) + "</div>" +
       '<div class="spell-hint">' + esc(d.hint) + "</div>" +
       body;
+  }
+
+  /* 词义配对（多邻国式）：左词右义，点选配对，全对提交 */
+  function stageMatch(ctx) {
+    var d = ctx.item;
+    var st = ctx.match || { matched: {}, pickT: -1, wrong: "" };
+    var name = ctx.label || "语法练习";
+    var left = d.pairs.map(function (p, i) { return { txt: p.t, i: i }; });
+    var right = (d.right || d.pairs.map(function (_, i) { return i; })).map(function (i) { return { txt: d.pairs[i].m, i: i }; });
+    var doneAll = d.pairs.every(function (_, i) { return st.matched[i]; });
+    var cell = function (txt, side, i, extra) {
+      var cls = "match-cell" + (extra || "");
+      var attr = "";
+      if (side === "t" && st.matched[i]) cls += " matched";
+      else if (side === "t" && st.pickT === i) cls += " picked";
+      if (side === "m" && st.matched[i]) cls += " matched";
+      if (st.wrong && st.wrong.side === side && st.wrong.i === i) cls += " wrong";
+      if (!st.matched[i]) attr = ' data-action="match-pick" data-side="' + side + '" data-idx="' + i + '"';
+      return '<div class="' + cls + '"' + attr + '>' + esc(txt) + "</div>";
+    };
+    var rows = left.map(function (L, r) {
+      var R = right[r];
+      return '<div class="match-row">' + cell(L.txt, "t", L.i) + cell(R.txt, "m", R.i) + "</div>";
+    }).join("");
+    var foot = doneAll
+      ? '<div class="explain ok">' + icon("check") + "<div><b>全部配对成功</b>这组词都是本课的重点词。</div></div>" +
+        '<div style="display:flex;justify-content:flex-end;margin-top:16px"><button class="btn btn-primary" data-action="match-done">继续</button></div>'
+      : '<div class="tiny muted" style="margin-top:12px">点击左边的词，再点右边对应的释义</div>';
+    return '<div class="stage-head"><h2>' + name + '</h2><span class="sh-step">' + (ctx.idx + 1) + " / " + ctx.total + "</span></div>" +
+      '<div class="quiz-sub">' + esc(d.point) + "</div>" +
+      '<div class="match-grid">' + rows + "</div>" + foot;
+  }
+
+  /* 点词组句（多邻国式）：把打乱的词块按序拼成完整句子 */
+  function stageOrder(ctx) {
+    var d = ctx.item;
+    var st = ctx.order || { picked: [], fb: null };
+    var name = ctx.label || "语法练习";
+    var pickedHtml = st.picked.map(function (wi, slot) {
+      return '<div class="order-slot"><button class="order-chip picked" data-action="order-unpick" data-slot="' + slot + '">' + esc(d.words[wi]) + "</button></div>";
+    }).join("");
+    var pickedSet = {};
+    st.picked.forEach(function (wi) { pickedSet[wi] = 1; });
+    var poolHtml = d.words.map(function (w, i) {
+      if (pickedSet[i]) return '<div class="order-slot ghost"></div>';
+      return '<div class="order-slot"><button class="order-chip" data-action="order-pick" data-idx="' + i + '">' + esc(w) + "</button></div>";
+    }).join("");
+    var body;
+    if (st.fb) {
+      body = '<div class="explain ' + (st.fb.correct ? "ok" : "no") + '">' + icon(st.fb.correct ? "check" : "x") +
+        "<div><b>" + (st.fb.correct ? "句子正确" : "正确语序：") + "</b>" + esc(d.answerText) + "</div>" +
+        (st.fb.correct ? "" : '<div class="tiny muted" style="margin-top:4px">' + esc(d.q) + "</div>") + "</div>" +
+        '<div style="display:flex;justify-content:flex-end;margin-top:16px"><button class="btn btn-primary" data-action="continue">' +
+        (st.fb.isLast ? "完成本组" : "继续") + "</button></div>";
+    } else {
+      body = '<div class="order-slots">' + pickedHtml + "</div>" +
+        '<div class="order-pool">' + poolHtml + "</div>" +
+        '<div style="display:flex;justify-content:flex-end;margin-top:14px"><button class="btn btn-primary" data-action="order-check"' +
+        (st.picked.length === d.words.length ? "" : ' disabled') + ">检查</button></div>";
+    }
+    return '<div class="stage-head"><h2>' + name + '</h2><span class="sh-step">' + (ctx.idx + 1) + " / " + ctx.total + "</span></div>" +
+      '<div class="quiz-q">把句子补充完整：<span class="muted">' + esc(d.q) + "</span></div>" +
+      '<div class="quiz-sub">' + esc(d.point) + "</div>" + body;
   }
 
   /* 听力 */
