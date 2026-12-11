@@ -13051,6 +13051,82 @@
               ],
               "r": "/jˈɛloʊ/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "Starter · 字母与颜色"
+          },
+          "grammar": [
+            {
+              "point": "特殊疑问句与冠词",
+              "rule": "问颜色用what color，元音前用an",
+              "drills": [
+                {
+                  "q": "早上见到Alice，你说：Good ___，Alice!",
+                  "opts": [
+                    "morning",
+                    "afternoon",
+                    "evening"
+                  ],
+                  "a": 0,
+                  "why": "早上问候固定用Good morning。"
+                },
+                {
+                  "q": "指着橙子问：What's this ___ English?",
+                  "opts": [
+                    "in",
+                    "on",
+                    "at"
+                  ],
+                  "a": 0,
+                  "why": "用英语说某物固定搭配in English。"
+                },
+                {
+                  "q": "问颜色：What color ___ it?",
+                  "opts": [
+                    "is",
+                    "are",
+                    "am"
+                  ],
+                  "a": 0,
+                  "why": "主语it是单数，be动词用is。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What's this in English? It's an orange.",
+              "tr": "这个用英语怎么说？它是一个橙子。",
+              "opts": [
+                "What's this in English? It's an orange.",
+                "What's this in English? It's a orange.",
+                "What are these in English? They're oranges."
+              ],
+              "a": 0
+            },
+            {
+              "text": "What color is it? It's blue.",
+              "tr": "它是什么颜色？它是蓝色的。",
+              "opts": [
+                "What color is it? It's blue.",
+                "What color are they? They're blue.",
+                "What color is it? It's black."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Good morning, Alice!",
+              "tr": "早上好，爱丽丝！",
+              "tip": "Good重读，morning降调"
+            },
+            {
+              "text": "What color is it? It's blue.",
+              "tr": "它是什么颜色？它是蓝色的。",
+              "tip": "color重读，blue降调"
+            }
           ]
         },
         {
@@ -13137,6 +13213,82 @@
                 }
               ],
               "r": "/ʃˈiː/"
+            }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "Starter · 字母与颜色"
+          },
+          "grammar": [
+            {
+              "point": "what引导的特殊疑问句",
+              "rule": "问什么用what，答语用it's",
+              "drills": [
+                {
+                  "q": "—What's this in English?\n—___ an orange.",
+                  "opts": [
+                    "It's",
+                    "This is",
+                    "That is"
+                  ],
+                  "a": 0,
+                  "why": "答What's this用It's，不用This is"
+                },
+                {
+                  "q": "—___ color is it?\n—It's purple.",
+                  "opts": [
+                    "What",
+                    "How",
+                    "Which"
+                  ],
+                  "a": 0,
+                  "why": "问颜色用What color，固定搭配"
+                },
+                {
+                  "q": "—Good morning, Alice!\n—Good ___, Bob!",
+                  "opts": [
+                    "morning",
+                    "afternoon",
+                    "evening"
+                  ],
+                  "a": 0,
+                  "why": "早上问候用Good morning，前后一致"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What's this in English? It's an orange.",
+              "tr": "这个用英语怎么说？它是一个橙子。",
+              "opts": [
+                "What's this in English? It's an orange.",
+                "What's this in English? It's a orange.",
+                "What's that in English? It's an orange."
+              ],
+              "a": 0
+            },
+            {
+              "text": "What color is your pen? It's white.",
+              "tr": "你的钢笔是什么颜色？它是白色的。",
+              "opts": [
+                "What color is your pen? It's white.",
+                "What color is his pen? It's white.",
+                "What color is your pen? It's purple."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Good morning, Alice!",
+              "tr": "早上好，爱丽丝！",
+              "tip": "Good重读，morning降调"
+            },
+            {
+              "text": "What color is it? It's blue.",
+              "tr": "它是什么颜色？它是蓝色的。",
+              "tip": "color重读，blue降调"
             }
           ]
         },
@@ -13225,6 +13377,82 @@
               ],
               "r": "/sˈɛvən/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U1 · 见面问候"
+          },
+          "grammar": [
+            {
+              "point": "What's your/his name?",
+              "rule": "问名字用What's，答用My/His name's",
+              "drills": [
+                {
+                  "q": "—What's your name? —___ name's Gina.",
+                  "opts": [
+                    "My",
+                    "His",
+                    "Your"
+                  ],
+                  "a": 0,
+                  "why": "问your name，答用My name's"
+                },
+                {
+                  "q": "—What's his name? —___ name's Jack.",
+                  "opts": [
+                    "My",
+                    "His",
+                    "Her"
+                  ],
+                  "a": 1,
+                  "why": "问his name，答用His name's"
+                },
+                {
+                  "q": "—Nice to meet you! —Nice to meet you, ___!",
+                  "opts": [
+                    "two",
+                    "too",
+                    "to"
+                  ],
+                  "a": 1,
+                  "why": "too意为“也”，用于句末"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What's your name? My name's Gina.",
+              "tr": "你叫什么名字？我叫吉娜。",
+              "opts": [
+                "What's your name? My name's Gina.",
+                "What's his name? His name's Gina.",
+                "What's your name? His name's Gina."
+              ],
+              "a": 0
+            },
+            {
+              "text": "What's his name? His name's Jack.",
+              "tr": "他叫什么名字？他叫杰克。",
+              "opts": [
+                "What's her name? Her name's Jack.",
+                "What's his name? His name's Jack.",
+                "What's his name? My name's Jack."
+              ],
+              "a": 1
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Nice to meet you!",
+              "tr": "很高兴见到你！",
+              "tip": "重读Nice和meet"
+            },
+            {
+              "text": "What's his name? His name's Jack.",
+              "tr": "他叫什么名字？他叫杰克。",
+              "tip": "What's连读，重读name"
+            }
           ]
         },
         {
@@ -13312,6 +13540,82 @@
               ],
               "r": "/ˈʌŋkəl/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U1 · 见面问候"
+          },
+          "grammar": [
+            {
+              "point": "特殊疑问句与物主代词",
+              "rule": "问名用What's，答用My/His",
+              "drills": [
+                {
+                  "q": "—___ your name? —My name's Gina.",
+                  "opts": [
+                    "What's",
+                    "Who's",
+                    "How's"
+                  ],
+                  "a": 0,
+                  "why": "问名字用What's，Who问人，How问状态。"
+                },
+                {
+                  "q": "—What's his name? —___ name's Jack.",
+                  "opts": [
+                    "His",
+                    "Her",
+                    "My"
+                  ],
+                  "a": 0,
+                  "why": "his指男性，与问句his保持一致。"
+                },
+                {
+                  "q": "—Nice to meet you! —___",
+                  "opts": [
+                    "Nice to meet you, too.",
+                    "What's your name?",
+                    "My name's Gina."
+                  ],
+                  "a": 0,
+                  "why": "初次见面回应用Nice to meet you, too."
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What's your name? My name's Gina.",
+              "tr": "你叫什么名字？我叫吉娜。",
+              "opts": [
+                "What's your name? My name's Gina.",
+                "What's his name? His name's Gina.",
+                "What's your name? My name's Jack."
+              ],
+              "a": 0
+            },
+            {
+              "text": "What's his name? His name's Jack.",
+              "tr": "他叫什么名字？他叫杰克。",
+              "opts": [
+                "What's her name? Her name's Jack.",
+                "What's his name? His name's Jack.",
+                "What's his name? His name's Gina."
+              ],
+              "a": 1
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Nice to meet you!",
+              "tr": "很高兴见到你！",
+              "tip": "重读Nice和meet"
+            },
+            {
+              "text": "What's his name? His name's Jack.",
+              "tr": "他叫什么名字？他叫杰克。",
+              "tip": "What's连读，重读name"
+            }
           ]
         },
         {
@@ -13398,6 +13702,82 @@
               ],
               "r": "/əbˈaʊt/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U2 · 这是我妹妹"
+          },
+          "grammar": [
+            {
+              "point": "指示代词与be动词",
+              "rule": "单数this/that配is，复数these/those配are",
+              "drills": [
+                {
+                  "q": "Look at the photo. ___ is my sister Mary.（介绍近处照片中的人）",
+                  "opts": [
+                    "This",
+                    "These",
+                    "Those"
+                  ],
+                  "a": 0,
+                  "why": "介绍近处单数人物用This is。"
+                },
+                {
+                  "q": "—Is she your sister? —Yes, ___.",
+                  "opts": [
+                    "she is",
+                    "he is",
+                    "she isn't"
+                  ],
+                  "a": 0,
+                  "why": "问句主语she，肯定回答用she is。"
+                },
+                {
+                  "q": "___ are my parents.",
+                  "opts": [
+                    "This",
+                    "That",
+                    "Those"
+                  ],
+                  "a": 2,
+                  "why": "parents是复数，用Those are。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "This is my sister Mary.",
+              "tr": "这是我妹妹玛丽。",
+              "opts": [
+                "This is my sister Mary.",
+                "That is my sister Mary.",
+                "These are my sisters Mary."
+              ],
+              "a": 0
+            },
+            {
+              "text": "Is she your sister? Yes, she is.",
+              "tr": "她是你妹妹吗？是的，她是。",
+              "opts": [
+                "Is she your sister? Yes, she is.",
+                "Is he your brother? Yes, he is.",
+                "Are they your sisters? Yes, they are."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "This is my grandpa.",
+              "tr": "这是我爷爷。",
+              "tip": "this is 连读，重读grandpa"
+            },
+            {
+              "text": "Those are my parents.",
+              "tr": "那些是我的父母。",
+              "tip": "those are 连读，重读parents"
+            }
           ]
         },
         {
@@ -13462,6 +13842,82 @@
                 }
               ],
               "r": "/klˈæsrˌuːm/"
+            }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U3 · 学习用品"
+          },
+          "grammar": [
+            {
+              "point": "名词性物主代词",
+              "rule": "my变mine，your变yours",
+              "drills": [
+                {
+                  "q": "—Is this your pencil? —Yes, it is. It's ___.（同学问铅笔）",
+                  "opts": [
+                    "my",
+                    "mine",
+                    "me"
+                  ],
+                  "a": 1,
+                  "why": "It's后接名词性物主代词mine，不接my"
+                },
+                {
+                  "q": "—What about this dictionary? —It's ___.（海伦的词典）",
+                  "opts": [
+                    "Helen",
+                    "Helen's",
+                    "Helens"
+                  ],
+                  "a": 1,
+                  "why": "表示某人的东西用名词所有格Helen's"
+                },
+                {
+                  "q": "—Is this your watch? —No, it isn't. It's ___.（不是我的表）",
+                  "opts": [
+                    "her",
+                    "hers",
+                    "she"
+                  ],
+                  "a": 1,
+                  "why": "hers是名词性物主代词，独立使用"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Is this your baseball? Yes, it is. It's mine.",
+              "tr": "这是你的棒球吗？是的。它是我的。",
+              "opts": [
+                "Is this your baseball? Yes, it is. It's mine.",
+                "Is that your baseball? Yes, it is. It's mine.",
+                "Is this your baseball? Yes, it is. It's yours."
+              ],
+              "a": 0
+            },
+            {
+              "text": "What about this notebook? It's Helen's.",
+              "tr": "这本笔记本呢？它是海伦的。",
+              "opts": [
+                "What about this notebook? It's Helen's.",
+                "What about this notebook? It's Helen.",
+                "What about these notebooks? They're Helen's."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Thank you for your help.",
+              "tr": "谢谢你的帮助。",
+              "tip": "thank you连读，重读help"
+            },
+            {
+              "text": "Is this your pencil? Yes, it is.",
+              "tr": "这是你的铅笔吗？是的。",
+              "tip": "this your连读，升调问句"
             }
           ]
         },
@@ -13550,6 +14006,82 @@
               ],
               "r": "/sˈɑkər/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U4 · 物品位置"
+          },
+          "grammar": [
+            {
+              "point": "Where 引导的特殊疑问句",
+              "rule": "问位置用 Where，答语用方位介词",
+              "drills": [
+                {
+                  "q": "—___ my schoolbag? —It's under the table.（找不到书包时问妈妈）",
+                  "opts": [
+                    "Where's",
+                    "Where are",
+                    "What's"
+                  ],
+                  "a": 0,
+                  "why": "schoolbag 是单数，用 Where's"
+                },
+                {
+                  "q": "—Are my books on the chair? —Yes, ___.（确认书的位置）",
+                  "opts": [
+                    "they are",
+                    "it is",
+                    "they aren't"
+                  ],
+                  "a": 0,
+                  "why": "books 是复数，答语用 they are"
+                },
+                {
+                  "q": "I think it's ___ your room.（猜测物品在房间里）",
+                  "opts": [
+                    "in",
+                    "on",
+                    "under"
+                  ],
+                  "a": 0,
+                  "why": "room 是空间，用介词 in"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Where's my tennis bat? It's on the sofa.",
+              "tr": "我的网球拍在哪里？它在沙发上。",
+              "opts": [
+                "Where's my tennis bat? It's on the sofa.",
+                "Where's my tennis bat? It's under the sofa.",
+                "Where are my tennis bats? They're on the sofa."
+              ],
+              "a": 0
+            },
+            {
+              "text": "Are their books in the bookcase? Yes, they are.",
+              "tr": "他们的书在书柜里吗？是的，它们在。",
+              "opts": [
+                "Are their books in the bookcase? Yes, they are.",
+                "Are their books on the bookcase? Yes, they are.",
+                "Is their book in the bookcase? Yes, it is."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Where's my schoolbag? It's under the table.",
+              "tr": "我的书包在哪里？它在桌子下面。",
+              "tip": "Where's 连读，重读 schoolbag"
+            },
+            {
+              "text": "I think it's in your room.",
+              "tr": "我想它在你的房间里。",
+              "tip": "think it's 连读，重读 room"
+            }
           ]
         },
         {
@@ -13625,6 +14157,82 @@
                 }
               ],
               "r": "/ˈæftər/"
+            }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U5 · 球类爱好"
+          },
+          "grammar": [
+            {
+              "point": "have的一般疑问句",
+              "rule": "Do问do答，主语后动词原形",
+              "drills": [
+                {
+                  "q": "—___ you have a volleyball? —Yes, I do.（询问对方是否有排球）",
+                  "opts": [
+                    "Do",
+                    "Does",
+                    "Are"
+                  ],
+                  "a": 0,
+                  "why": "主语you用Do提问，后接动词原形have。"
+                },
+                {
+                  "q": "—Does she have a basketball? —No, she ___.",
+                  "opts": [
+                    "doesn't",
+                    "don't",
+                    "isn't"
+                  ],
+                  "a": 0,
+                  "why": "Does提问用doesn't否定回答。"
+                },
+                {
+                  "q": "Let's ___ basketball after class!",
+                  "opts": [
+                    "play",
+                    "plays",
+                    "playing"
+                  ],
+                  "a": 0,
+                  "why": "Let's后接动词原形，表示建议。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Do you have a soccer ball?",
+              "tr": "你有一个足球吗？",
+              "opts": [
+                "Do you have a soccer ball?",
+                "Does he have a soccer ball?",
+                "Do you have a basketball?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "Let's play volleyball after school.",
+              "tr": "放学后我们去打排球吧。",
+              "opts": [
+                "Let's play volleyball after school.",
+                "Let's play basketball after school.",
+                "Let's play volleyball after class."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "That sounds fun.",
+              "tr": "那听起来很有趣。",
+              "tip": "重读sounds和fun"
+            },
+            {
+              "text": "Let's play basketball!",
+              "tr": "我们去打篮球吧！",
+              "tip": "Let's连读，重读basketball"
             }
           ]
         },
@@ -13713,6 +14321,82 @@
               ],
               "r": "/wˈiːk/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U6 · 食物喜好"
+          },
+          "grammar": [
+            {
+              "point": "一般现在时喜好问答",
+              "rule": "do/does 提问，动词原形答",
+              "drills": [
+                {
+                  "q": "—___ you like bananas? —Yes, I do.（询问对方喜好）",
+                  "opts": [
+                    "Do",
+                    "Does",
+                    "Are"
+                  ],
+                  "a": 0,
+                  "why": "主语 you 用 Do 提问，后接动词原形。"
+                },
+                {
+                  "q": "I like strawberries, ___ I don't like pears.（表达喜欢与不喜欢）",
+                  "opts": [
+                    "and",
+                    "but",
+                    "so"
+                  ],
+                  "a": 1,
+                  "why": "前后意思相反，用 but 表转折。"
+                },
+                {
+                  "q": "—Does he like salad? —No, he ___.（回答第三人称单数提问）",
+                  "opts": [
+                    "doesn't",
+                    "don't",
+                    "isn't"
+                  ],
+                  "a": 0,
+                  "why": "Does 提问用 doesn't 作否定回答。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Do you like hamburgers? Yes, I do.",
+              "tr": "你喜欢汉堡包吗？是的，我喜欢。",
+              "opts": [
+                "Do you like hamburgers? Yes, I do.",
+                "Does he like hamburgers? Yes, he does.",
+                "Do you like hamburgers? No, I don't."
+              ],
+              "a": 0
+            },
+            {
+              "text": "She likes salad, but she doesn't like tomatoes.",
+              "tr": "她喜欢沙拉，但她不喜欢西红柿。",
+              "opts": [
+                "She likes salad, but she doesn't like tomatoes.",
+                "She likes salad, but she doesn't like tomato.",
+                "He likes salad, but he doesn't like tomatoes."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Do you like bananas? Yes, I do.",
+              "tr": "你喜欢香蕉吗？是的，我喜欢。",
+              "tip": "like 重读，Do 轻读"
+            },
+            {
+              "text": "I like pears, but I don't like salad.",
+              "tr": "我喜欢梨，但我不喜欢沙拉。",
+              "tip": "but 前稍停顿"
+            }
           ]
         },
         {
@@ -13777,6 +14461,82 @@
                 }
               ],
               "r": "/wˈɑnt/"
+            }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U6 · 食物喜好"
+          },
+          "grammar": [
+            {
+              "point": "一般现在时喜好问答",
+              "rule": "do问do答，does问does答",
+              "drills": [
+                {
+                  "q": "—___ you like bananas? —Yes, I do.（询问对方喜好）",
+                  "opts": [
+                    "Do",
+                    "Does",
+                    "Are"
+                  ],
+                  "a": 0,
+                  "why": "主语you用助动词Do提问"
+                },
+                {
+                  "q": "I like strawberries, ___ I don't like pears.（表达喜欢与不喜欢）",
+                  "opts": [
+                    "but",
+                    "and",
+                    "so"
+                  ],
+                  "a": 0,
+                  "why": "前后意思相反，用but连接"
+                },
+                {
+                  "q": "—Does he like salad? —No, he ___.（回答第三人称单数）",
+                  "opts": [
+                    "doesn't",
+                    "don't",
+                    "isn't"
+                  ],
+                  "a": 0,
+                  "why": "Does问用doesn't答，主语he"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Do you like carrots? Yes, I do.",
+              "tr": "你喜欢胡萝卜吗？是的，我喜欢。",
+              "opts": [
+                "Do you like carrots? Yes, I do.",
+                "Does he like carrots? Yes, he does.",
+                "Do you like carrots? No, I don't."
+              ],
+              "a": 0
+            },
+            {
+              "text": "He likes rice, but he doesn't like salad.",
+              "tr": "他喜欢米饭，但他不喜欢沙拉。",
+              "opts": [
+                "He likes rice, but he doesn't like salad.",
+                "He likes salad, but he doesn't like rice.",
+                "She likes rice, but she doesn't like salad."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Do you like apples? Yes, I do.",
+              "tr": "你喜欢苹果吗？是的，我喜欢。",
+              "tip": "like与apples连读"
+            },
+            {
+              "text": "I like carrots, but I don't like pears.",
+              "tr": "我喜欢胡萝卜，但我不喜欢梨。",
+              "tip": "but前稍停顿，don't重读"
             }
           ]
         },
@@ -13854,6 +14614,82 @@
               ],
               "r": "/twˈɛlv/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U7 · 购物价格"
+          },
+          "grammar": [
+            {
+              "point": "How much 问价格",
+              "rule": "单数用is，复数用are",
+              "drills": [
+                {
+                  "q": "— How much ___ this T-shirt? — It's seven dollars.",
+                  "opts": [
+                    "is",
+                    "are",
+                    "am"
+                  ],
+                  "a": 0,
+                  "why": "this T-shirt是单数，be动词用is"
+                },
+                {
+                  "q": "— How much ___ these socks? — They're three dollars.",
+                  "opts": [
+                    "is",
+                    "are",
+                    "am"
+                  ],
+                  "a": 1,
+                  "why": "these socks是复数，be动词用are"
+                },
+                {
+                  "q": "— Can I help you? — Yes, please. I ___ a sweater.",
+                  "opts": [
+                    "want",
+                    "wants",
+                    "wanting"
+                  ],
+                  "a": 0,
+                  "why": "主语I后用动词原形want"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "How much is this skirt? It's eleven dollars.",
+              "tr": "这条裙子多少钱？十一美元。",
+              "opts": [
+                "How much is this skirt? It's eleven dollars.",
+                "How much are this skirt? It's eleven dollars.",
+                "How much is these skirt? It's eleven dollars."
+              ],
+              "a": 0
+            },
+            {
+              "text": "How much are these socks? They're twelve dollars.",
+              "tr": "这些袜子多少钱？十二美元。",
+              "opts": [
+                "How much is these socks? It's twelve dollars.",
+                "How much are these socks? They're twelve dollars.",
+                "How much are these sock? They're twelve dollars."
+              ],
+              "a": 1
+            }
+          ],
+          "speaking": [
+            {
+              "text": "How much is this T-shirt? It's seven dollars.",
+              "tr": "这件T恤多少钱？七美元。",
+              "tip": "How much连读，重读much"
+            },
+            {
+              "text": "Can I help you? Yes, please. I want a sweater.",
+              "tr": "需要帮忙吗？是的，请。我想要一件毛衣。",
+              "tip": "Can I连读，重读want"
+            }
           ]
         },
         {
@@ -13918,6 +14754,82 @@
                 }
               ],
               "r": "/vˈɛriː/"
+            }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U7 · 购物价格"
+          },
+          "grammar": [
+            {
+              "point": "how much 问价格",
+              "rule": "单数用is，复数用are",
+              "drills": [
+                {
+                  "q": "— How much ___ this T-shirt? — It's seven dollars.",
+                  "opts": [
+                    "is",
+                    "are",
+                    "am"
+                  ],
+                  "a": 0,
+                  "why": "this T-shirt是单数，be动词用is"
+                },
+                {
+                  "q": "— How much ___ these socks? — They're three dollars.",
+                  "opts": [
+                    "is",
+                    "are",
+                    "be"
+                  ],
+                  "a": 1,
+                  "why": "these socks是复数，be动词用are"
+                },
+                {
+                  "q": "— Can I help you? — Yes, please. I ___ a sweater.",
+                  "opts": [
+                    "want",
+                    "wants",
+                    "wanting"
+                  ],
+                  "a": 0,
+                  "why": "主语I后用动词原形want"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "How much is this T-shirt? It's seven dollars.",
+              "tr": "这件T恤多少钱？七美元。",
+              "opts": [
+                "How much is this T-shirt? It's seven dollars.",
+                "How much are this T-shirt? It's seven dollars.",
+                "How much is these T-shirts? They're seven dollars."
+              ],
+              "a": 0
+            },
+            {
+              "text": "How much are these socks? They're three dollars.",
+              "tr": "这些袜子多少钱？三美元。",
+              "opts": [
+                "How much is these socks? It's three dollars.",
+                "How much are these socks? They're three dollars.",
+                "How much are these sock? They're three dollar."
+              ],
+              "a": 1
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Can I help you? Yes, please. I want a sweater.",
+              "tr": "需要帮忙吗？是的，请。我想要一件毛衣。",
+              "tip": "want a 连读"
+            },
+            {
+              "text": "How much are these socks? They're three dollars.",
+              "tr": "这些袜子多少钱？三美元。",
+              "tip": "重读how much和three"
             }
           ]
         },
@@ -14006,6 +14918,82 @@
               ],
               "r": "/dʒˌuːlˈaɪ/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U8 · 日期月份"
+          },
+          "grammar": [
+            {
+              "point": "when引导的特殊疑问句",
+              "rule": "问时间用when，答语用on加日期",
+              "drills": [
+                {
+                  "q": "—___ is your birthday? —My birthday is on May 2nd.",
+                  "opts": [
+                    "When",
+                    "How old",
+                    "What"
+                  ],
+                  "a": 0,
+                  "why": "问生日日期用when提问"
+                },
+                {
+                  "q": "My birthday is ___ May 2nd.",
+                  "opts": [
+                    "in",
+                    "on",
+                    "at"
+                  ],
+                  "a": 1,
+                  "why": "具体某一天前用介词on"
+                },
+                {
+                  "q": "—How old are you? —I'm ___.",
+                  "opts": [
+                    "thirteen",
+                    "thirteenth",
+                    "the thirteen"
+                  ],
+                  "a": 0,
+                  "why": "问年龄答基数词，不用序数词"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "When is your birthday? My birthday is on May 2nd.",
+              "tr": "你的生日是什么时候？我的生日在5月2日。",
+              "opts": [
+                "When is your birthday? My birthday is on May 2nd.",
+                "When is his birthday? His birthday is on May 2nd.",
+                "When is your birthday? My birthday is on May 12th."
+              ],
+              "a": 0
+            },
+            {
+              "text": "How old are you? I'm thirteen.",
+              "tr": "你多大了？我十三岁。",
+              "opts": [
+                "How old are you? I'm thirteen.",
+                "How old is she? She's thirteen.",
+                "How old are you? I'm thirty."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Do you want to come to my birthday party?",
+              "tr": "你想来参加我的生日聚会吗？",
+              "tip": "want to连读，重读birthday"
+            },
+            {
+              "text": "My birthday is on June 2nd.",
+              "tr": "我的生日在6月2日。",
+              "tip": "on弱读，重读June"
+            }
           ]
         },
         {
@@ -14082,6 +15070,82 @@
               ],
               "r": "/θˈɜːrd/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U8 · 日期月份"
+          },
+          "grammar": [
+            {
+              "point": "when引导的特殊疑问句",
+              "rule": "问日期用When is，答用on加序数词",
+              "drills": [
+                {
+                  "q": "—___ is your birthday? —My birthday is on May 2nd.",
+                  "opts": [
+                    "When",
+                    "What",
+                    "Where"
+                  ],
+                  "a": 0,
+                  "why": "问生日日期用When is"
+                },
+                {
+                  "q": "My birthday is ___ May 2nd.",
+                  "opts": [
+                    "in",
+                    "on",
+                    "at"
+                  ],
+                  "a": 1,
+                  "why": "具体日期前用介词on"
+                },
+                {
+                  "q": "—How old are you? —I'm ___.",
+                  "opts": [
+                    "thirteen",
+                    "thirteenth",
+                    "the thirteen"
+                  ],
+                  "a": 0,
+                  "why": "问年龄答基数词，不用序数词"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "When is your birthday?",
+              "tr": "你的生日是什么时候？",
+              "opts": [
+                "When is your birthday?",
+                "When is his birthday?",
+                "When is your party?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "My birthday is on May 2nd.",
+              "tr": "我的生日在5月2日。",
+              "opts": [
+                "My birthday is on May 2nd.",
+                "My birthday is on March 2nd.",
+                "His birthday is on May 2nd."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Do you want to come to my birthday party?",
+              "tr": "你想来参加我的生日聚会吗？",
+              "tip": "want to连读，重读birthday"
+            },
+            {
+              "text": "My birthday is on September third.",
+              "tr": "我的生日在9月3日。",
+              "tip": "on September连读，重读third"
+            }
           ]
         },
         {
@@ -14146,6 +15210,82 @@
                 }
               ],
               "r": "/trˈɪp/"
+            }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U8 · 日期月份"
+          },
+          "grammar": [
+            {
+              "point": "特殊疑问句与介词on",
+              "rule": "问日期用When，答具体日用on",
+              "drills": [
+                {
+                  "q": "—___ is your birthday? —My birthday is on May 2nd.",
+                  "opts": [
+                    "When",
+                    "How old",
+                    "What"
+                  ],
+                  "a": 0,
+                  "why": "问日期用When，答语是具体日期"
+                },
+                {
+                  "q": "My birthday is ___ May 2nd.",
+                  "opts": [
+                    "in",
+                    "on",
+                    "at"
+                  ],
+                  "a": 1,
+                  "why": "具体某一天前用介词on"
+                },
+                {
+                  "q": "—How old are you? —I'm ___.",
+                  "opts": [
+                    "thirteen",
+                    "thirteenth",
+                    "the thirteen"
+                  ],
+                  "a": 0,
+                  "why": "回答年龄用基数词thirteen"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "When is your birthday?",
+              "tr": "你的生日是什么时候？",
+              "opts": [
+                "When is your birthday?",
+                "When is his birthday?",
+                "When is your party?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "My birthday is on May 2nd.",
+              "tr": "我的生日在5月2日。",
+              "opts": [
+                "My birthday is on May 2nd.",
+                "My birthday is on March 2nd.",
+                "His birthday is on May 2nd."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "When is your birthday?",
+              "tr": "你的生日是什么时候？",
+              "tip": "When is 连读，重读birthday"
+            },
+            {
+              "text": "My birthday is on May 2nd.",
+              "tr": "我的生日在5月2日。",
+              "tip": "重读May和second"
             }
           ]
         },
@@ -14223,6 +15363,82 @@
               ],
               "r": "/tˈuːzdiː/"
             }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U9 · 学科课程"
+          },
+          "grammar": [
+            {
+              "point": "特殊疑问句与介词on",
+              "rule": "问科目用what，问原因用why，问时间用when",
+              "drills": [
+                {
+                  "q": "—___ is your favorite subject? —My favorite subject is science.（询问最喜欢的科目）",
+                  "opts": [
+                    "What",
+                    "Why",
+                    "When"
+                  ],
+                  "a": 0,
+                  "why": "问“什么科目”用What，答语是具体科目。"
+                },
+                {
+                  "q": "—Why do you like math? —___ it's fun.",
+                  "opts": [
+                    "Because",
+                    "So",
+                    "And"
+                  ],
+                  "a": 0,
+                  "why": "Why问原因，答语用Because引导原因。"
+                },
+                {
+                  "q": "I have Chinese ___ Monday.",
+                  "opts": [
+                    "on",
+                    "in",
+                    "at"
+                  ],
+                  "a": 0,
+                  "why": "具体星期几前用介词on，如on Monday。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "My favorite subject is science.",
+              "tr": "我最喜欢的科目是科学。",
+              "opts": [
+                "My favorite subject is science.",
+                "My favorite subject is math.",
+                "My favorite subjects are science."
+              ],
+              "a": 0
+            },
+            {
+              "text": "I have math on Tuesday.",
+              "tr": "我星期二有数学课。",
+              "opts": [
+                "I have math on Tuesday.",
+                "I have math on Monday.",
+                "She has math on Tuesday."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "What's your favorite subject?",
+              "tr": "你最喜欢的科目是什么？",
+              "tip": "What's重读，your轻读"
+            },
+            {
+              "text": "Because it's fun.",
+              "tr": "因为它很有趣。",
+              "tip": "Because重读，it's连读"
+            }
           ]
         },
         {
@@ -14287,6 +15503,82 @@
                 }
               ],
               "r": "/sˈʌndˌeɪ/"
+            }
+          ],
+          "_sec": {
+            "book": "七上",
+            "u": "U9 · 学科课程"
+          },
+          "grammar": [
+            {
+              "point": "特殊疑问句与介词on",
+              "rule": "问科目用what，问原因用why，问时间用when",
+              "drills": [
+                {
+                  "q": "—___ is your favorite subject? —My favorite subject is science.",
+                  "opts": [
+                    "What",
+                    "Why",
+                    "When"
+                  ],
+                  "a": 0,
+                  "why": "问“什么科目”用what，答语是science"
+                },
+                {
+                  "q": "—Why do you like it? —___ it's fun.",
+                  "opts": [
+                    "Because",
+                    "So",
+                    "But"
+                  ],
+                  "a": 0,
+                  "why": "why问原因，用because回答"
+                },
+                {
+                  "q": "—When do you have math? —I have math ___ Monday.",
+                  "opts": [
+                    "on",
+                    "in",
+                    "at"
+                  ],
+                  "a": 0,
+                  "why": "具体星期几前用介词on"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "My favorite subject is science.",
+              "tr": "我最喜欢的科目是科学。",
+              "opts": [
+                "My favorite subject is science.",
+                "My favorite subject is math.",
+                "My favorite subjects are science."
+              ],
+              "a": 0
+            },
+            {
+              "text": "I have math on Monday.",
+              "tr": "我星期一有数学课。",
+              "opts": [
+                "I have math on Monday.",
+                "I have math on Wednesday.",
+                "She has math on Monday."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "What's your favorite subject?",
+              "tr": "你最喜欢的科目是什么？",
+              "tip": "What's重读，your轻读"
+            },
+            {
+              "text": "Because it's fun.",
+              "tr": "因为它很有趣。",
+              "tip": "Because重读，it's连读"
             }
           ]
         },
@@ -14375,6 +15667,82 @@
               ],
               "r": "/wˈiːkˌɛnd/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U1 · 能力社团"
+          },
+          "grammar": [
+            {
+              "point": "情态动词can的用法",
+              "rule": "can后动词原形，否定can't",
+              "drills": [
+                {
+                  "q": "—___ you play the piano? —Yes, I can.（问对方能力）",
+                  "opts": [
+                    "Can",
+                    "Do",
+                    "Are"
+                  ],
+                  "a": 0,
+                  "why": "问能力用Can，后接动词原形play。"
+                },
+                {
+                  "q": "—What club do you want to ___? —The chess club.（询问想加入的社团）",
+                  "opts": [
+                    "join",
+                    "joins",
+                    "joining"
+                  ],
+                  "a": 0,
+                  "why": "助动词do后接动词原形join。"
+                },
+                {
+                  "q": "—Are you good ___ old people? —Yes, I am.（询问是否善于与老人相处）",
+                  "opts": [
+                    "with",
+                    "at",
+                    "for"
+                  ],
+                  "a": 0,
+                  "why": "be good with sb.意为善于与某人相处。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Can you play the violin?",
+              "tr": "你会拉小提琴吗？",
+              "opts": [
+                "Can you play the violin?",
+                "Can he play the violin?",
+                "Can you play the drums?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "I want to join the music club.",
+              "tr": "我想加入音乐社团。",
+              "opts": [
+                "I want to join the music club.",
+                "I want to join the chess club.",
+                "He wants to join the music club."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Can you play the guitar?",
+              "tr": "你会弹吉他吗？",
+              "tip": "重读can和guitar"
+            },
+            {
+              "text": "I want to join the music club.",
+              "tr": "我想加入音乐社团。",
+              "tip": "want to连读，重读music"
+            }
           ]
         },
         {
@@ -14440,6 +15808,82 @@
               ],
               "r": "/wˈɜːrk/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U2 · 日常作息"
+          },
+          "grammar": [
+            {
+              "point": "一般现在时特殊疑问句",
+              "rule": "does问，动词还原",
+              "drills": [
+                {
+                  "q": "情景：问同学通常几点起床。—What time ___ you usually get up? —I usually get up at six thirty.",
+                  "opts": [
+                    "do",
+                    "does",
+                    "are"
+                  ],
+                  "a": 0,
+                  "why": "主语you是第二人称，助动词用do。"
+                },
+                {
+                  "q": "情景：问Tom几点睡觉。—When ___ Tom go to bed? —He goes to bed at nine.",
+                  "opts": [
+                    "do",
+                    "does",
+                    "is"
+                  ],
+                  "a": 1,
+                  "why": "主语Tom是第三人称单数，助动词用does。"
+                },
+                {
+                  "q": "情景：说妹妹七点吃早饭。—She ___ breakfast at seven.",
+                  "opts": [
+                    "eat",
+                    "eats",
+                    "eating"
+                  ],
+                  "a": 1,
+                  "why": "主语She是第三人称单数，动词加s。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "I usually take a shower at six forty.",
+              "tr": "我通常六点四十洗澡。",
+              "opts": [
+                "I usually take a shower at six forty.",
+                "She usually takes a shower at six forty.",
+                "I usually take a shower at six fifty."
+              ],
+              "a": 0
+            },
+            {
+              "text": "Tom goes to work at seven fifty.",
+              "tr": "汤姆七点五十去上班。",
+              "opts": [
+                "Tom goes to work at seven fifty.",
+                "Tom go to work at seven fifty.",
+                "Tom goes to work at seven forty."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "What time do you usually get up?",
+              "tr": "你通常几点起床？",
+              "tip": "what time重读，do弱读"
+            },
+            {
+              "text": "She eats breakfast at seven.",
+              "tr": "她七点吃早饭。",
+              "tip": "eats重读，at弱读"
+            }
           ]
         },
         {
@@ -14504,6 +15948,82 @@
                 }
               ],
               "r": "/tˈeɪst/"
+            }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U2 · 日常作息"
+          },
+          "grammar": [
+            {
+              "point": "一般现在时特殊疑问句",
+              "rule": "问作息用What time/When，三单用does",
+              "drills": [
+                {
+                  "q": "—___ do you usually get up? —I usually get up at six thirty.（问作息时间）",
+                  "opts": [
+                    "What time",
+                    "How time",
+                    "Where time"
+                  ],
+                  "a": 0,
+                  "why": "问具体时间用What time，搭配一般现在时。"
+                },
+                {
+                  "q": "She ___ breakfast at seven.（描述她的日常习惯）",
+                  "opts": [
+                    "eat",
+                    "eats",
+                    "eating"
+                  ],
+                  "a": 1,
+                  "why": "主语She是第三人称单数，动词加-s。"
+                },
+                {
+                  "q": "—When does Tom go to bed? —He ___ to bed at nine.",
+                  "opts": [
+                    "go",
+                    "goes",
+                    "going"
+                  ],
+                  "a": 1,
+                  "why": "does提问后，答句主语He用goes。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "I usually get up at six thirty.",
+              "tr": "我通常六点半起床。",
+              "opts": [
+                "I usually get up at six thirty.",
+                "I usually get up at six thirteen.",
+                "She usually gets up at six thirty."
+              ],
+              "a": 0
+            },
+            {
+              "text": "He goes to bed at nine.",
+              "tr": "他九点上床睡觉。",
+              "opts": [
+                "He goes to bed at nine.",
+                "He goes to bed at ten.",
+                "They go to bed at nine."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "What time do you usually get up?",
+              "tr": "你通常几点起床？",
+              "tip": "重读time和up，do弱读"
+            },
+            {
+              "text": "She eats breakfast at seven.",
+              "tr": "她七点吃早饭。",
+              "tip": "eats重读，at弱读连读"
             }
           ]
         },
@@ -14603,6 +16123,82 @@
               ],
               "r": "/trˈuː/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U3 · 交通出行"
+          },
+          "grammar": [
+            {
+              "point": "How引导的特殊疑问句",
+              "rule": "问方式用How，问时长用How long",
+              "drills": [
+                {
+                  "q": "—___ do you get to school? —I ride my bike.（询问上学方式）",
+                  "opts": [
+                    "How",
+                    "How long",
+                    "How far"
+                  ],
+                  "a": 0,
+                  "why": "询问交通方式用How，答语ride my bike表示方式"
+                },
+                {
+                  "q": "—___ does it take? —About fifteen minutes.（询问花费时间）",
+                  "opts": [
+                    "How far",
+                    "How long",
+                    "How"
+                  ],
+                  "a": 1,
+                  "why": "How long问时间长短，答语是时间段"
+                },
+                {
+                  "q": "—How far is it ___ your home to school? —About two kilometers.",
+                  "opts": [
+                    "from",
+                    "between",
+                    "to"
+                  ],
+                  "a": 0,
+                  "why": "固定搭配from...to...表示从某地到某地"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "How do you get to school? I ride my bike.",
+              "tr": "你怎样去上学？我骑自行车。",
+              "opts": [
+                "How do you get to school? I ride my bike.",
+                "How does he get to school? He rides his bike.",
+                "How do they get to school? They ride their bikes."
+              ],
+              "a": 0
+            },
+            {
+              "text": "How long does it take? About fifteen minutes.",
+              "tr": "要花多长时间？大约十五分钟。",
+              "opts": [
+                "How long does it take? About fifteen minutes.",
+                "How far is it? About fifteen kilometers.",
+                "How long does it take? About fifty minutes."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "How far is it from your home to school?",
+              "tr": "从你家到学校有多远？",
+              "tip": "from your 连读，重读far"
+            },
+            {
+              "text": "It takes about seventy minutes by bus.",
+              "tr": "乘公共汽车大约要七十分钟。",
+              "tip": "takes about 连读，重读seventy"
+            }
           ]
         },
         {
@@ -14689,6 +16285,82 @@
                 }
               ],
               "r": "/koʊˈɑlə/"
+            }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U4 · 校规纪律"
+          },
+          "grammar": [
+            {
+              "point": "祈使句否定与情态动词",
+              "rule": "Don't加动原，have to加动原",
+              "drills": [
+                {
+                  "q": "课堂情景：老师提醒大家不要在教室里吃东西。___ eat in class.",
+                  "opts": [
+                    "Don't",
+                    "Doesn't",
+                    "Not"
+                  ],
+                  "a": 0,
+                  "why": "否定祈使句用Don't加动词原形。"
+                },
+                {
+                  "q": "图书馆情景：我们必须在图书馆保持安静。We ___ be quiet in the library.",
+                  "opts": [
+                    "have to",
+                    "has to",
+                    "having to"
+                  ],
+                  "a": 0,
+                  "why": "主语We后用have to加动词原形。"
+                },
+                {
+                  "q": "走廊情景：问能否在走廊听音乐。Can we listen to music in the hallways? ___",
+                  "opts": [
+                    "No, we can't.",
+                    "No, we don't.",
+                    "No, we aren't."
+                  ],
+                  "a": 0,
+                  "why": "Can问句用can't作否定回答。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Don't eat in class, please.",
+              "tr": "请不要在课堂上吃东西。",
+              "opts": [
+                "Don't eat in class, please.",
+                "Don't eats in class, please.",
+                "Don't eating in class, please."
+              ],
+              "a": 0
+            },
+            {
+              "text": "We have to be quiet in the library.",
+              "tr": "我们必须在图书馆保持安静。",
+              "opts": [
+                "We have to be quiet in the library.",
+                "We has to be quiet in the library.",
+                "We have to are quiet in the library."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Don't eat in class.",
+              "tr": "不要在课堂上吃东西。",
+              "tip": "Don't重读，eat连读"
+            },
+            {
+              "text": "We have to be quiet in the library.",
+              "tr": "我们必须在图书馆保持安静。",
+              "tip": "have to连读，quiet重读"
             }
           ]
         },
@@ -14777,6 +16449,82 @@
               ],
               "r": "/pˈɛt/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U5 · 动物园里"
+          },
+          "grammar": [
+            {
+              "point": "特殊疑问句与原因答语",
+              "rule": "Why问原因，Because来回答",
+              "drills": [
+                {
+                  "q": "—___ do you like pandas? —Because they're kind of interesting.",
+                  "opts": [
+                    "Why",
+                    "Where",
+                    "What"
+                  ],
+                  "a": 0,
+                  "why": "问原因用Why，答语Because呼应"
+                },
+                {
+                  "q": "—Where ___ lions from? —They're from South Africa.",
+                  "opts": [
+                    "are",
+                    "is",
+                    "do"
+                  ],
+                  "a": 0,
+                  "why": "主语lions是复数，be动词用are"
+                },
+                {
+                  "q": "Let's ___ the lions first.",
+                  "opts": [
+                    "see",
+                    "sees",
+                    "seeing"
+                  ],
+                  "a": 0,
+                  "why": "Let's后接动词原形，不加s或ing"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Why do you like pandas?",
+              "tr": "你为什么喜欢熊猫？",
+              "opts": [
+                "Why do you like pandas?",
+                "Why does he like pandas?",
+                "Why do you like lions?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "They're from South Africa.",
+              "tr": "它们来自南非。",
+              "opts": [
+                "They're from South Africa.",
+                "It's from South Africa.",
+                "They're from Australia."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Let's see the lions first.",
+              "tr": "我们先去看狮子吧。",
+              "tip": "Let's连读，重读lions"
+            },
+            {
+              "text": "Because they're kind of cute.",
+              "tr": "因为它们有点可爱。",
+              "tip": "they're弱读，重读cute"
+            }
           ]
         },
         {
@@ -14863,6 +16611,82 @@
                 }
               ],
               "r": "/ˈoʊvər/"
+            }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U5 · 动物园里"
+          },
+          "grammar": [
+            {
+              "point": "why与because问答",
+              "rule": "why问原因，because来回答",
+              "drills": [
+                {
+                  "q": "—___ do you like pandas? —Because they're kind of interesting.",
+                  "opts": [
+                    "Why",
+                    "Where",
+                    "What"
+                  ],
+                  "a": 0,
+                  "why": "答语because表原因，故用why提问"
+                },
+                {
+                  "q": "—Why do you like cats? —___ they're kind of shy.",
+                  "opts": [
+                    "Because",
+                    "So",
+                    "And"
+                  ],
+                  "a": 0,
+                  "why": "回答why问句用because引导原因"
+                },
+                {
+                  "q": "—Where ___ lions from? —They're from South Africa.",
+                  "opts": [
+                    "are",
+                    "is",
+                    "do"
+                  ],
+                  "a": 0,
+                  "why": "主语lions为复数，be动词用are"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Let's see the lions first.",
+              "tr": "我们先去看狮子吧。",
+              "opts": [
+                "Let's see the lions first.",
+                "Let's see the lion first.",
+                "Let's see the pandas first."
+              ],
+              "a": 0
+            },
+            {
+              "text": "Where are lions from?",
+              "tr": "狮子来自哪里？",
+              "opts": [
+                "Where are lions from?",
+                "Where is lions from?",
+                "Where are lions in?"
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Why do you like pandas?",
+              "tr": "你为什么喜欢熊猫？",
+              "tip": "why重读，do轻读连读"
+            },
+            {
+              "text": "They're from South Africa.",
+              "tr": "它们来自南非。",
+              "tip": "They're连读，Africa重音在前"
             }
           ]
         },
@@ -14951,6 +16775,82 @@
               ],
               "r": "/drˈæɡən/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U6 · 现在进行"
+          },
+          "grammar": [
+            {
+              "point": "现在进行时",
+              "rule": "be加动词ing，正在做",
+              "drills": [
+                {
+                  "q": "Look! My mother ___ soup in the kitchen.（情景：妈妈正在厨房做汤）",
+                  "opts": [
+                    "makes",
+                    "is making",
+                    "make"
+                  ],
+                  "a": 1,
+                  "why": "主语my mother是第三人称单数，正在做用is making"
+                },
+                {
+                  "q": "—What ___ you doing? —I'm watching TV.",
+                  "opts": [
+                    "are",
+                    "do",
+                    "is"
+                  ],
+                  "a": 0,
+                  "why": "主语you，现在进行时用are加doing"
+                },
+                {
+                  "q": "—Is he reading a newspaper? —Yes, he ___.",
+                  "opts": [
+                    "is",
+                    "does",
+                    "are"
+                  ],
+                  "a": 0,
+                  "why": "Is he问句用is回答，Yes, he is"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What are you doing? I'm washing my clothes.",
+              "tr": "你在做什么？我在洗衣服。",
+              "opts": [
+                "What are you doing? I'm washing my clothes.",
+                "What is he doing? He's washing his clothes.",
+                "What are they doing? They're washing their clothes."
+              ],
+              "a": 0
+            },
+            {
+              "text": "Is she using the computer? Yes, she is.",
+              "tr": "她正在用电脑吗？是的，她在用。",
+              "opts": [
+                "Is he using the computer? Yes, he is.",
+                "Is she using the computer? Yes, she is.",
+                "Are they using the computer? Yes, they are."
+              ],
+              "a": 1
+            }
+          ],
+          "speaking": [
+            {
+              "text": "They're making soup in the kitchen.",
+              "tr": "他们正在厨房做汤。",
+              "tip": "重读soup和kitchen"
+            },
+            {
+              "text": "Is he reading a newspaper? Yes, he is.",
+              "tr": "他正在看报纸吗？是的。",
+              "tip": "reading a连读，重读newspaper"
+            }
           ]
         },
         {
@@ -15038,6 +16938,82 @@
               ],
               "r": "/vˈɪzɪt/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U6 · 现在进行"
+          },
+          "grammar": [
+            {
+              "point": "现在进行时",
+              "rule": "be加动词ing，正在做",
+              "drills": [
+                {
+                  "q": "Look! The children ___ in the park.",
+                  "opts": [
+                    "play",
+                    "are playing",
+                    "plays"
+                  ],
+                  "a": 1,
+                  "why": "Look提示正在进行，主语复数用are playing"
+                },
+                {
+                  "q": "—What ___ you doing now? —I'm watching TV.",
+                  "opts": [
+                    "are",
+                    "do",
+                    "is"
+                  ],
+                  "a": 0,
+                  "why": "you前用are构成现在进行时疑问句"
+                },
+                {
+                  "q": "—Is he reading a newspaper? —Yes, he ___.",
+                  "opts": [
+                    "is",
+                    "does",
+                    "are"
+                  ],
+                  "a": 0,
+                  "why": "Is he问句用is作肯定简答"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What are you doing? I'm watching TV.",
+              "tr": "你在做什么？我在看电视。",
+              "opts": [
+                "What are you doing? I'm watching TV.",
+                "What is he doing? He's watching TV.",
+                "What are you doing? I'm making soup."
+              ],
+              "a": 0
+            },
+            {
+              "text": "They're making soup in the kitchen.",
+              "tr": "他们正在厨房做汤。",
+              "opts": [
+                "They're making soup in the kitchen.",
+                "They're making soup in the park.",
+                "He's making soup in the kitchen."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "What are you doing? I'm watching TV.",
+              "tr": "你在做什么？我在看电视。",
+              "tip": "重读doing和watching"
+            },
+            {
+              "text": "They're making soup in the kitchen.",
+              "tr": "他们正在厨房做汤。",
+              "tip": "making soup连读"
+            }
           ]
         },
         {
@@ -15114,6 +17090,82 @@
               ],
               "r": "/wˈɪntər/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U7 · 天气季节"
+          },
+          "grammar": [
+            {
+              "point": "现在进行时与天气句型",
+              "rule": "天气问How's，动作问What doing",
+              "drills": [
+                {
+                  "q": "—___ the weather in Canada? —It's snowing.",
+                  "opts": [
+                    "How's",
+                    "What's",
+                    "Where's"
+                  ],
+                  "a": 0,
+                  "why": "问天气用How's the weather固定搭配"
+                },
+                {
+                  "q": "—What are you doing? —I ___ computer games.",
+                  "opts": [
+                    "play",
+                    "am playing",
+                    "plays"
+                  ],
+                  "a": 1,
+                  "why": "现在进行时be加动词ing表正在做"
+                },
+                {
+                  "q": "—How's it going? —___",
+                  "opts": [
+                    "It's raining.",
+                    "Great!",
+                    "I'm skating."
+                  ],
+                  "a": 1,
+                  "why": "How's it going问近况，答Great"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "How's the weather in Europe? It's raining.",
+              "tr": "欧洲的天气怎么样？正在下雨。",
+              "opts": [
+                "How's the weather in Europe? It's raining.",
+                "How's the weather in Canada? It's snowing.",
+                "What's the weather in Europe? It's raining."
+              ],
+              "a": 0
+            },
+            {
+              "text": "What are you doing? I'm drinking juice.",
+              "tr": "你在做什么？我在喝果汁。",
+              "opts": [
+                "What are you doing? I'm drinking juice.",
+                "What is he doing? He's drinking juice.",
+                "What are you doing? I'm drinking juices."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "How's it going? Great!",
+              "tr": "最近怎么样？好极了！",
+              "tip": "How's it连读，Great重读"
+            },
+            {
+              "text": "I'm skating in winter vacation.",
+              "tr": "我在寒假滑冰。",
+              "tip": "skating重读，in弱读"
+            }
           ]
         },
         {
@@ -15189,6 +17241,82 @@
                 }
               ],
               "r": "/sˈʌnʃˌaɪn/"
+            }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U8 · 街区问路"
+          },
+          "grammar": [
+            {
+              "point": "there be句型与方位介词",
+              "rule": "there be表存在，方位介词定位置",
+              "drills": [
+                {
+                  "q": "—Is there a post office near here? —Yes, ___.",
+                  "opts": [
+                    "there is",
+                    "there are",
+                    "it is"
+                  ],
+                  "a": 0,
+                  "why": "there be问句用there is回答"
+                },
+                {
+                  "q": "Where's the hotel? It's ___ the police station.",
+                  "opts": [
+                    "behind",
+                    "between",
+                    "across"
+                  ],
+                  "a": 0,
+                  "why": "behind表示在……后面"
+                },
+                {
+                  "q": "Just go ___ Bridge Street and turn left.",
+                  "opts": [
+                    "along",
+                    "on",
+                    "at"
+                  ],
+                  "a": 0,
+                  "why": "go along意为沿着……走"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Is there a post office near here?",
+              "tr": "这附近有邮局吗？",
+              "opts": [
+                "Is there a post office near here?",
+                "Is there a post office near there?",
+                "Are there post offices near here?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "The hotel is behind the police station.",
+              "tr": "旅馆在警察局后面。",
+              "opts": [
+                "The hotel is behind the police station.",
+                "The hotel is beside the police station.",
+                "The hotels are behind the police station."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "Just go along Bridge Street and turn left.",
+              "tr": "沿着大桥街走，然后左转。",
+              "tip": "go along连读，turn重读"
+            },
+            {
+              "text": "It's behind the police station.",
+              "tr": "它在警察局后面。",
+              "tip": "behind重读，the弱读"
             }
           ]
         },
@@ -15288,6 +17416,82 @@
               ],
               "r": "/wˈeɪ/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U9 · 外貌描述"
+          },
+          "grammar": [
+            {
+              "point": "外貌描述句型",
+              "rule": "问外貌用look like，答用be+have",
+              "drills": [
+                {
+                  "q": "—What does your brother look like?\n—He ___ tall and has short hair.",
+                  "opts": [
+                    "is",
+                    "has",
+                    "does"
+                  ],
+                  "a": 0,
+                  "why": "tall是形容词，用be动词is"
+                },
+                {
+                  "q": "Do you know the girl ___ long curly hair?",
+                  "opts": [
+                    "in",
+                    "with",
+                    "of"
+                  ],
+                  "a": 1,
+                  "why": "with表“带有”，修饰人"
+                },
+                {
+                  "q": "—What does she look like?\n—She's of medium ___.",
+                  "opts": [
+                    "build",
+                    "hair",
+                    "glasses"
+                  ],
+                  "a": 0,
+                  "why": "medium build意为中等身材"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What does he look like? He's tall and has curly hair.",
+              "tr": "他长什么样？他很高，留着卷发。",
+              "opts": [
+                "What does he look like? He's tall and has curly hair.",
+                "What does she look like? She's tall and has curly hair.",
+                "What does he look like? He's short and has curly hair."
+              ],
+              "a": 0
+            },
+            {
+              "text": "Do you know the singer with glasses?",
+              "tr": "你认识那位戴眼镜的歌手吗？",
+              "opts": [
+                "Do you know the singer with glasses?",
+                "Do you know the singer with blonde hair?",
+                "Does he know the singer with glasses?"
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "She's of medium build.",
+              "tr": "她中等身材。",
+              "tip": "重读medium和build"
+            },
+            {
+              "text": "He's tall and has curly hair.",
+              "tr": "他很高，留着卷发。",
+              "tip": "and轻读，curly重读"
+            }
           ]
         },
         {
@@ -15375,6 +17579,82 @@
               ],
               "r": "/dˈʌmplɪŋ/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U10 · 食物点餐"
+          },
+          "grammar": [
+            {
+              "point": "would like 句型",
+              "rule": "would like 后接名词，疑问把 would 提前",
+              "drills": [
+                {
+                  "q": "在面馆点餐：I ___ like some beef noodles, please.",
+                  "opts": [
+                    "would",
+                    "will",
+                    "am"
+                  ],
+                  "a": 0,
+                  "why": "would like 表示想要，固定搭配"
+                },
+                {
+                  "q": "服务员问碗的大小：What size ___ you like?",
+                  "opts": [
+                    "would",
+                    "do",
+                    "are"
+                  ],
+                  "a": 0,
+                  "why": "What size would you like 是固定问句"
+                },
+                {
+                  "q": "询问是否需要饺子：___ you like some dumplings?",
+                  "opts": [
+                    "Would",
+                    "Do",
+                    "Are"
+                  ],
+                  "a": 0,
+                  "why": "Would you like 用于礼貌询问"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "I'd like some mutton noodles, please.",
+              "tr": "我想要一些羊肉面。",
+              "opts": [
+                "I'd like some mutton noodles.",
+                "I'd like some beef noodles.",
+                "I like some mutton noodles."
+              ],
+              "a": 0
+            },
+            {
+              "text": "What size would you like? A medium bowl.",
+              "tr": "你想要多大碗？中碗。",
+              "opts": [
+                "What size would you like? A medium bowl.",
+                "What size would he like? A medium bowl.",
+                "What size would you like? A small bowl."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "I'd like some noodles, please.",
+              "tr": "我想要一些面条。",
+              "tip": "I'd 连读，like 重读"
+            },
+            {
+              "text": "Would you like some dumplings?",
+              "tr": "你想要一些饺子吗？",
+              "tip": "Would you 连读，升调"
+            }
           ]
         },
         {
@@ -15461,6 +17741,82 @@
                 }
               ],
               "r": "/kˈændiː/"
+            }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U10 · 食物点餐"
+          },
+          "grammar": [
+            {
+              "point": "would like 句型",
+              "rule": "would like 后接名词或不定式",
+              "drills": [
+                {
+                  "q": "—What ___ you like? —I'd like some porridge, please.",
+                  "opts": [
+                    "would",
+                    "do",
+                    "are"
+                  ],
+                  "a": 0,
+                  "why": "would like 固定搭配，疑问句把 would 提前"
+                },
+                {
+                  "q": "I'd like some ___, please.",
+                  "opts": [
+                    "onion",
+                    "onions",
+                    "a onion"
+                  ],
+                  "a": 1,
+                  "why": "some 后接可数名词复数，onion 加 s"
+                },
+                {
+                  "q": "—___ you like some pancakes? —Yes, please.",
+                  "opts": [
+                    "Would",
+                    "Do",
+                    "Are"
+                  ],
+                  "a": 0,
+                  "why": "征求意愿用 Would you like，不用 Do"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "I'd like a medium bowl of noodles, please.",
+              "tr": "我想要一碗中份的面条。",
+              "opts": [
+                "I'd like a medium bowl of noodles.",
+                "I'd like a small bowl of noodles.",
+                "I'd like a medium bowl of dumplings."
+              ],
+              "a": 0
+            },
+            {
+              "text": "Would you like some porridge with onions?",
+              "tr": "你想要一些带洋葱的粥吗？",
+              "opts": [
+                "Would you like some porridge with onions?",
+                "Would he like some porridge with onions?",
+                "Would you like some pancakes with onions?"
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "What size would you like? A medium bowl, please.",
+              "tr": "你想要什么份量？请给我一个中碗。",
+              "tip": "size 重读，would you 连读"
+            },
+            {
+              "text": "Would you like some dumplings? Yes, please.",
+              "tr": "你想要一些饺子吗？好的，请来一些。",
+              "tip": "like 重读，some 轻读"
             }
           ]
         },
@@ -15560,6 +17916,82 @@
               ],
               "r": "/ˈɪntərˌɛstɪd/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U11 · 学校郊游"
+          },
+          "grammar": [
+            {
+              "point": "一般过去时",
+              "rule": "过去事，动词用过去式",
+              "drills": [
+                {
+                  "q": "— ___ your school trip? — It was great!（询问郊游感受）",
+                  "opts": [
+                    "How was",
+                    "How is",
+                    "How were"
+                  ],
+                  "a": 0,
+                  "why": "主语trip单数，过去时用was"
+                },
+                {
+                  "q": "— Did you go to the zoo? — No, I ___ to a farm.（回答去向）",
+                  "opts": [
+                    "go",
+                    "went",
+                    "going"
+                  ],
+                  "a": 1,
+                  "why": "Did提问，答句用过去式went"
+                },
+                {
+                  "q": "We ___ some strawberries and took photos.（农场活动）",
+                  "opts": [
+                    "pick",
+                    "picked",
+                    "picks"
+                  ],
+                  "a": 1,
+                  "why": "and连接took，前后时态一致"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "Did you go to the zoo yesterday?",
+              "tr": "你昨天去动物园了吗？",
+              "opts": [
+                "Did you go to the zoo yesterday?",
+                "Did she go to the zoo yesterday?",
+                "Do you go to the zoo yesterday?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "We picked some strawberries on the farm.",
+              "tr": "我们在农场摘了一些草莓。",
+              "opts": [
+                "We picked some strawberries on the farm.",
+                "We pick some strawberries on the farm.",
+                "We picked some apples on the farm."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "How was your school trip?",
+              "tr": "你的学校郊游怎么样？",
+              "tip": "How was 连读，重读was"
+            },
+            {
+              "text": "It was great and exciting!",
+              "tr": "它很棒也很令人兴奋！",
+              "tip": "was great 连读，重读great"
+            }
           ]
         },
         {
@@ -15625,6 +18057,82 @@
               ],
               "r": "/kˈaɪt/"
             }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U12 · 周末往事"
+          },
+          "grammar": [
+            {
+              "point": "一般过去时特殊疑问句",
+              "rule": "did 提问，动词还原",
+              "drills": [
+                {
+                  "q": "—What ___ you do last weekend? —I did my homework.（询问周末活动）",
+                  "opts": [
+                    "do",
+                    "did",
+                    "does"
+                  ],
+                  "a": 1,
+                  "why": "last weekend 是过去时间，助动词用 did。"
+                },
+                {
+                  "q": "—Who visited her grandma? —Becky ___.（回答谁做了某事）",
+                  "opts": [
+                    "did",
+                    "does",
+                    "do"
+                  ],
+                  "a": 0,
+                  "why": "用 did 代替前面动词，避免重复。"
+                },
+                {
+                  "q": "We ___ boating and camped by the lake.（描述周末活动）",
+                  "opts": [
+                    "go",
+                    "went",
+                    "goes"
+                  ],
+                  "a": 1,
+                  "why": "and 后 camped 是过去式，前面也用过去式。"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What did you do last weekend?",
+              "tr": "你上周末做了什么？",
+              "opts": [
+                "What did you do last weekend?",
+                "What do you do last weekend?",
+                "What did she do last weekend?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "Who visited her grandma? Becky did.",
+              "tr": "谁看望了她奶奶？贝基去的。",
+              "opts": [
+                "Who visited her grandma? Becky did.",
+                "Who visits her grandma? Becky does.",
+                "Who visited his grandma? Becky did."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "What did you do last weekend?",
+              "tr": "你上周末做了什么？",
+              "tip": "did you 连读，重读 do"
+            },
+            {
+              "text": "We went boating and camped by the lake.",
+              "tr": "我们去划船，还在湖边露营。",
+              "tip": "went 和 camped 重读"
+            }
           ]
         },
         {
@@ -15689,6 +18197,82 @@
                 }
               ],
               "r": "/wˈeɪk/"
+            }
+          ],
+          "_sec": {
+            "book": "七下",
+            "u": "U12 · 周末往事"
+          },
+          "grammar": [
+            {
+              "point": "一般过去时特殊疑问",
+              "rule": "did问，动词原形记心间",
+              "drills": [
+                {
+                  "q": "—What ___ you do last weekend? —I did my homework.（询问周末活动）",
+                  "opts": [
+                    "do",
+                    "did",
+                    "does"
+                  ],
+                  "a": 1,
+                  "why": "last weekend是过去时间，助动词用did"
+                },
+                {
+                  "q": "—Who visited her grandma? —Becky ___.（回答谁做了某事）",
+                  "opts": [
+                    "did",
+                    "does",
+                    "do"
+                  ],
+                  "a": 0,
+                  "why": "回答过去动作，用did代替visited"
+                },
+                {
+                  "q": "We ___ boating and camped by the lake.（描述周末经历）",
+                  "opts": [
+                    "go",
+                    "went",
+                    "going"
+                  ],
+                  "a": 1,
+                  "why": "and后camped是过去式，前面也用过去式"
+                }
+              ]
+            }
+          ],
+          "listening": [
+            {
+              "text": "What did you do last weekend?",
+              "tr": "你上周末做了什么？",
+              "opts": [
+                "What did you do last weekend?",
+                "What do you do last weekend?",
+                "What did she do last weekend?"
+              ],
+              "a": 0
+            },
+            {
+              "text": "Becky visited her grandma last weekend.",
+              "tr": "贝基上周末看望了她的奶奶。",
+              "opts": [
+                "Becky visited her grandma last weekend.",
+                "Becky visits her grandma last weekend.",
+                "Becky visited her grandpa last weekend."
+              ],
+              "a": 0
+            }
+          ],
+          "speaking": [
+            {
+              "text": "What did you do last weekend?",
+              "tr": "你上周末做了什么？",
+              "tip": "did you 连读，重读what"
+            },
+            {
+              "text": "We went boating and camped by the lake.",
+              "tr": "我们去划船，还在湖边露营。",
+              "tip": "went boating 连读，重读camped"
             }
           ]
         }
