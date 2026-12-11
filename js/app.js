@@ -501,16 +501,20 @@
     var cur = LC.pending.grammar[0];
     var item = LC.items.grammar[cur];
     if (!item || item.type !== "match") return;
-    if (!LC.matchState) LC.matchState = { matched: {}, pickT: -1, wrong: null };
+    if (!LC.matchState) LC.matchState = { matched: {}, pickT: -1, wrong: null, wrongT: -1, last: null };
     var st = LC.matchState;
     if (st.matched[idx]) return;
     if (side === "t") { st.pickT = st.pickT === idx ? -1 : idx; st.wrong = null; paintLesson(); return; }
     if (st.pickT < 0) { toast("先点左边的单词", ""); return; }
     if (item.pairs[st.pickT].m === item.pairs[idx].m) {
       st.matched[st.pickT] = true; st.matched[idx] = true;
-      st.pickT = -1; st.wrong = null;
+      st.last = { t: st.pickT, m: idx };
+      st.pickT = -1; st.wrong = null; st.wrongT = -1;
     } else {
-      st.wrong = { side: "m", i: idx };
+      st.wrong = { side: "m", i: idx }; st.wrongT = st.pickT;
+      setTimeout(function () {
+        if (LC && LC.matchState === st && !LC.answering) { st.wrong = null; st.wrongT = -1; paintLesson(); }
+      }, 450);
     }
     paintLesson();
   }
