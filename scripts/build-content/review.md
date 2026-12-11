@@ -6,56 +6,56 @@
 
 | # | 原词 | 读音 | 释义 | 例句 | 判定 |
 |---|---|---|---|---|---|
-| 1 | locate | /lˈoʊkˌeɪt/ | 定位；位于 | Bats use ultrasound to locate obstacles. ／ 蝙蝠使用超音波来定位障碍物。 | 待复核 |
-| 2 | outcome | /ˈaʊtkˌʌm/ | 结果；成果 | The match outcome made everyone happy. ／ 比赛结果让每个人都很开心。 | 待复核 |
-| 3 | march | /mˈɑrtʃ/ | 三月；游行 | Today is March 5th. ／ 今天是三月五号。 | 待复核 |
-| 4 | accomplish | /əkˈɑmplɪʃ/ | 完成；实现 | We didn't accomplish much. ／ 我们没取得什么成果。 | 待复核 |
-| 5 | smile | /smˈaɪl/ | 微笑；笑容 | But he did not often smile. ／ 但是他不常微笑。 | 待复核 |
-| 6 | justify | /dʒˈʌstəfˌaɪ/ | 证明正当；辩护 | The end does not always justify the means. ／ 目的正当并不总能使手段正当。 | 待复核 |
-| 7 | spy | /spˈaɪ/ | 间谍；暗中监视 | One of them is a spy. ／ 他们其中一人是间谍。 | 待复核 |
-| 8 | fill | /fˈɪl/ | 填满；装满 | Fill it up. ／ 把它填满。 | 对 |
-| 9 | sound | /sˈaʊnd/ | 声音；听起来 | What's that sound? ／ 那是什么声音？ | 待复核 |
-| 10 | troubled | /trˈʌbəld/ | 烦恼的；不安的 | He's troubled. ／ 他心烦意乱。 | 待复核 |
-| 11 | pressure | /prˈɛʃər/ | 压力；压强 | Venus' air pressure is very high. ／ 金星的大气压力非常高。 | 待复核 |
-| 12 | drown | /drˈaʊn/ | 淹死；溺水 | The child knows how to swim, so she won't drown in the water. ／ 这个孩子知道如何游泳，所以她不会在水里溺死。 | 待复核 |
-| 13 | absence | /ˈæbsəns/ | 缺席；不在 | Did anyone come in my absence? ／ 我不在的时候有没有人来？ | 待复核 |
-| 14 | humanitarian | /hjˌuːmˌænətˈɛriːən/ | 人道主义的 | The students sent humanitarian help to the poor area. ／ 学生们向贫困地区提供了人道主义援助。 | 待复核 |
-| 15 | joint | /dʒˈɔɪnt/ | 关节；联合的 | My knee joint hurts after running. ／ 跑步后我的膝关节疼。 | 对 |
-| 16 | earth | /ˈɜːrθ/ | 地球；泥土 | Earth is a planet. ／ 地球是一个行星。 | 对 |
-| 17 | choke | /tʃˈoʊk/ | 窒息；噎住 | The boy began to choke on a small piece of bread. ／ 那个男孩被一小块面包噎住了。 | 待复核 |
-| 18 | trillion | /trˈɪljən/ | 万亿；兆 | There are a trillion stars in the sky. ／ 天空中有万亿颗星星。 | 待复核 |
-| 19 | household | /hˈaʊshˌoʊld/ | 家庭；家户 | Every household in our town has clean water. ／ 我们镇上的每个家庭都有干净的水。 | 待复核 |
-| 20 | govern | /ɡˈʌvərn/ | 统治；管理 | To govern a country is no easy job. ／ 治理一个国家不是件容易的事。 | 待复核 |
-| 21 | climate | /klˈaɪmət/ | 气候；氛围 | What's your favorite climate? ／ 你最喜欢什么气候？ | 待复核 |
-| 22 | include | /ˌɪnklˈuːd/ | 包括；包含 | The price does not include the box. ／ 这个价格不包含这个箱子。 | 待复核 |
-| 23 | advantage | /ædvˈæntɪdʒ/ | 优势；有利条件 | You have the advantage of a good education. ／ 你受过良好教育，这是你的优势。 | 待复核 |
-| 24 | monthly | /mˈʌnθliː/ | 每月的；月刊 | Attached is my monthly report. ／ 附上我这个月的报告。 | 待复核 |
-| 25 | leap | /lˈiːp/ | 跳跃；跃过 | The cat can leap over the small box. ／ 这只猫能跃过那个小盒子。 | 待复核 |
-| 26 | fountain | /fˈaʊntən/ | 喷泉；泉源 | There is a fountain in the park. ／ 公园里有一个喷泉。 | 待复核 |
-| 27 | commentator | /kˈɑməntˌeɪtər/ | 评论员；解说员 | Tom is a sports commentator. ／ 汤姆是体育解说员。 | 待复核 |
-| 28 | elect | /ɪlˈɛkt/ | 选举；选择 | We elect a new class monitor every term. ／ 我们每学期选举一位新班长。 | 待复核 |
-| 29 | establishment | /ɪstˈæblɪʃmənt/ | 建立；机构 | The establishment of the new library took a year. ／ 新图书馆的建立花了一年时间。 | 待复核 |
-| 30 | modification | /mˌɑdəfəkˈeɪʃən/ | 修改；改进 | Through genetic modification, we can improve crops. ／ 通过基因改造，我们可以改良农作物。 | 待复核 |
-| 31 | not | /nˈɑt/ | 不；没有 | It's not important. ／ 这个不重要。 | 待复核 |
-| 32 | star | /stˈɑr/ | 星星；明星 | Antares is a red star. ／ 心宿二是一颗红色的星星。 | 待复核 |
-| 33 | release | /riːlˈiːs/ | 释放；发布 | The students will release the birds this afternoon. ／ 学生们今天下午将把鸟放走。 | 待复核 |
-| 34 | order | /ˈɔːrdər/ | 命令；订购 | I didn't order this. ／ 我没有点这个。 | 待复核 |
-| 35 | constitute | /kˈɑnstətˌuːt/ | 构成；组成 | These things constitute a balanced meal. ／ 这些东西构成了一顿营养均衡的饭。 | 待复核 |
-| 36 | stamp | /stˈæmp/ | 邮票；印章 | I need a stamp. ／ 我需要一张邮票。 | 待复核 |
-| 37 | precision | /priːsˈɪʒən/ | 精确；精密 | Precision is important in math. ／ 精确性在数学中很重要。 | 待复核 |
-| 38 | bottom | /bˈɑtəm/ | 底部；底端 | The keys are at the bottom of my bag. ／ 钥匙在我包的底部。 | 待复核 |
-| 39 | ever | /ˈɛvər/ | 曾经；从来 | He hardly ever opens a book. ／ 他几乎从来不翻书。 | 对 |
-| 40 | also | /ˈɔːlsoʊ/ | 也；同样 | I also went. ／ 我也去了。 | 待复核 |
-| 41 | run | /rˈʌn/ | 跑；经营 | Fire! Run! ／ 着火了！快跑啊！ | 待复核 |
-| 42 | further | /fˈɜːrðər/ | 更远；进一步 | I can't walk any further. ／ 我不能再往前走了。 | 待复核 |
-| 43 | confirmation | /kˌɑnfərmˈeɪʃən/ | 确认；证实 | I got confirmation about the match time. ／ 我得到了比赛时间的确认。 | 待复核 |
-| 44 | box | /bˈɑks/ | 盒子；箱子 | The box is almost empty. ／ 盒子几乎是空的。 | 待复核 |
-| 45 | bloody | /blˈʌdiː/ | 血腥的；血淋淋的 | Because American dramas are very bloody, he doesn't like watching them. ／ 因为他认为美剧镜头很血腥，所以他不喜欢看美剧。 | 待复核 |
-| 46 | encourage | /ɛnkˈɜːrɪdʒ/ | 鼓励；激励 | Encourage others. ／ 多多鼓励他人。 | 待复核 |
-| 47 | consequently | /kˈɑnsəkwəntliː/ | 因此；所以 | It rained, and consequently the match was canceled. ／ 下雨了，因此比赛被取消了。 | 待复核 |
-| 48 | hunt | /hˈʌnt/ | 打猎；搜寻 | He likes to hunt. ／ 他喜欢打猎。 | 待复核 |
-| 49 | fear | /fˈɪr/ | 害怕；恐惧 | Tom admitted his fear. ／ 汤姆承认了他的恐惧。 | 待复核 |
-| 50 | competitive | /kəmpˈɛtətɪv/ | 有竞争力的；好胜的 | She is overly competitive. ／ 她是个任何事情都喜欢和别人一比高下的人。 | 待复核 |
+| 1 | possible | /pˈɑsəbəl/ | 可能的；尽可能 | Read as much as possible. ／ 尽可能地多阅读书籍。 | 待复核 |
+| 2 | where | /wˈɛr/ | 哪里 | Where is my schoolbag? ／ 我的书包在哪里？ | 待复核 |
+| 3 | nose | /nˈoʊz/ | 鼻子；嗅觉 | My nose itches. ／ 我的鼻子好痒。 | 待复核 |
+| 4 | reckon | /rˈɛkən/ | 认为；估计 | I reckon he will be back soon. ／ 我想他会很快回来的。 | 待复核 |
+| 5 | screen | /skrˈiːn/ | 屏幕；银幕 | It's just a blip on a screen. ／ 只是在屏幕上闪了一下。 | 待复核 |
+| 6 | release | /riːlˈiːs/ | 释放；发布 | The students will release the birds this afternoon. ／ 学生们今天下午将把鸟放走。 | 待复核 |
+| 7 | academy | /əkˈædəmiː/ | 学院；研究院 | My sister studies music at an academy. ／ 我姐姐在一所学院学习音乐。 | 待复核 |
+| 8 | neglect | /nəɡlˈɛkt/ | 忽视；疏忽 | You are not to neglect your duty. ／ 你不能漠视你的责任。 | 待复核 |
+| 9 | everywhere | /ˈɛvriːwˌɛr/ | 到处；处处 | We're everywhere. ／ 我们无处不在。 | 待复核 |
+| 10 | defeat | /dɪfˈiːt/ | 击败；失败 | But a man is not made for defeat. A man can be destroyed but not defeated. ／ 人不是为失败而生的。一个人可以被毁灭，但不能被打败。 | 待复核 |
+| 11 | together | /təɡˈɛðər/ | 一起；共同 | Let's get together again! ／ 让我们再聚在一起！ | 待复核 |
+| 12 | lie | /lˈaɪ/ | 说谎；谎言 | I never lie. ／ 我从不说谎。 | 待复核 |
+| 13 | collision | /kəlˈɪʒən/ | 碰撞；冲突 | The two cars had a small collision yesterday. ／ 昨天两辆汽车发生了一次小碰撞。 | 待复核 |
+| 14 | place | /plˈeɪs/ | 地方；放置 | You are in a safe place. ／ 您在一个安全的地方。 | 待复核 |
+| 15 | flight | /flˈaɪt/ | 航班；飞行 | My flight was delayed. ／ 我的航班晚点了。 | 待复核 |
+| 16 | inappropriate | /ˌɪnəprˈoʊpriːɪt/ | 不恰当的；不合适的 | It is inappropriate to shout in class. ／ 在课堂上大喊是不恰当的。 | 待复核 |
+| 17 | charge | /tʃˈɑrdʒ/ | 充电；收费 | I need to charge it. ／ 我得给它充电。 | 待复核 |
+| 18 | forever | /fərˈɛvər/ | 永远；永久 | I want to live forever. ／ 我想要永远活下去。 | 待复核 |
+| 19 | because | /bɪkˈɔːz/ | 因为；由于 | He can't come because he's ill. ／ 他因为生病来不了。 | 待复核 |
+| 20 | property | /prˈɑpərtiː/ | 财产；房产 | This is my property. ／ 这是我的财产。 | 待复核 |
+| 21 | spark | /spˈɑrk/ | 火花；引发 | A small spark can start a campfire. ／ 一个小火花可以点燃篝火。 | 待复核 |
+| 22 | stun | /stˈʌn/ | 使震惊；使昏迷 | The magic show will stun the children. ／ 魔术表演会让孩子们震惊。 | 待复核 |
+| 23 | tea | /tˈiː/ | 茶；茶叶 | My grandpa likes to drink tea. ／ 我爷爷喜欢喝茶。 | 待复核 |
+| 24 | disk | /dˈɪsk/ | 磁盘；圆盘 | I've formatted your hard disk by mistake. ／ 我不小心格式化了你的硬盘。 | 待复核 |
+| 25 | complicate | /kˈɑmpləkˌeɪt/ | 使复杂；使难懂 | Too many rules can complicate a simple game. ／ 太多规则会使简单的游戏变得复杂。 | 待复核 |
+| 26 | northern | /nˈɔːrðərn/ | 北方的；北部的 | The term "qipao" is widely used in Northern China. ／ “旗袍”这个词语在中国北方广为使用。 | 待复核 |
+| 27 | long | /lˈɔːŋ/ | 长的；长久 | About how long will it take? ／ 大概会花多少时间？ | 待复核 |
+| 28 | seven | /sˈɛvən/ | 七；七个 | I have seven books in my schoolbag. ／ 我的书包里有七本书。 | 待复核 |
+| 29 | wake | /wˈeɪk/ | 醒来；唤醒 | I wake up at seven every morning. ／ 我每天早上七点醒来。 | 待复核 |
+| 30 | reveal | /rɪvˈiːl/ | 揭示；透露 | The test reveals that he studies hard. ／ 这次测验表明他学习很努力。 | 待复核 |
+| 31 | north | /nˈɔːrθ/ | 北方；北部 | Harbin is in the north of China. ／ 哈尔滨在中国的北部。 | 待复核 |
+| 32 | thief | /θˈiːf/ | 小偷；贼 | He is a thief. ／ 他是个小偷。 | 待复核 |
+| 33 | beer | /bˈɪr/ | 啤酒；一杯啤酒 | He ordered a beer. ／ 他点了一杯啤酒。 | 待复核 |
+| 34 | pair | /pˈɛr/ | 一双；一对 | I bought a pair of shoes. ／ 我买了一双鞋子。 | 待复核 |
+| 35 | all | /ˈɔːl/ | 全部；所有 | I'm not tired at all. ／ 我根本不累。 | 待复核 |
+| 36 | senior | /sˈiːnjər/ | 年长的；资深的 | She gave her seat to a senior citizen. ／ 她把她的座位让给了一个老人。 | 对 |
+| 37 | eastern | /ˈiːstərn/ | 东方的；东部的 | The sun rises in the eastern sky. ／ 太阳从东边的天空升起。 | 待复核 |
+| 38 | mob | /mˈɑb/ | 暴民；围攻 | The mob waited outside the old building. ／ 那群暴民在老建筑外面等着。 | 待复核 |
+| 39 | important | /ˌɪmpˈɔːrtənt/ | 重要的；重大的 | It's not important. ／ 这个不重要。 | 待复核 |
+| 40 | solve | /sˈɑlv/ | 解决；解答 | Can you solve this problem? ／ 你能解决这个问题吗？ | 待复核 |
+| 41 | champion | /tʃˈæmpiːən/ | 冠军；拥护者 | There can only be one world champion. The question is: Who will it be? ／ 只有一个人能成为世界冠军。问题是：会是谁呢？ | 待复核 |
+| 42 | warm | /wˈɔːrm/ | 温暖的 | Spring is warm and we like to walk outside. ／ 春天很温暖，我们喜欢在外面散步。 | 待复核 |
+| 43 | guardian | /ɡˈɑrdiːən/ | 监护人；保护者 | I regard myself as your guardian. ／ 我把自己当成你的监护人。 | 待复核 |
+| 44 | total | /tˈoʊtəl/ | 总的；总数 | We sat in total silence. ／ 我们一言不发地坐着。 | 待复核 |
+| 45 | lover | /lˈʌvər/ | 爱好者；情人 | He's a bread lover. ／ 他热爱面包。 | 待复核 |
+| 46 | vague | /vˈeɪɡ/ | 模糊的；含糊的 | This paragraph is vague. ／ 这一个段落是模糊不清的。 | 待复核 |
+| 47 | December | /dɪsˈɛmbər/ | 十二月 | We often play in the snow in December. ／ 我们经常在十二月玩雪。 | 待复核 |
+| 48 | fellow | /fˈɛloʊ/ | 家伙；同伴 | He's a good fellow. ／ 他是个好人。 | 待复核 |
+| 49 | far | /fˈɑr/ | 远的；遥远 | It's not that far. ／ 不是那么远。 | 待复核 |
+| 50 | large | /lˈɑrdʒ/ | 大的；大量的 | Is it large enough? ／ 它够大吗？ | 待复核 |
 
 ## 日语（50 词）
 

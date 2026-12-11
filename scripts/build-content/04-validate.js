@@ -52,11 +52,19 @@ function contains(term, text) {
   if (/^[A-Za-z' -]+$/.test(term)) {
     const re = new RegExp("(^|[^A-Za-z])" + term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^A-Za-z]|$)", "i");
     if (re.test(text)) return true;
-    /* 词根兜底：允许规则变形（shoe→shoes、supervise→supervises、class→classes）。
-       归一化去尾缀后再比，避免生成端允许变形而校验端误杀 */
-    const norm = w => w.toLowerCase().replace(/(ies|ied)$/g, "y").replace(/(es|s|ed|ing)$/g, "").replace(/e$/g, "");
+    /* 词根兜底：允许规则变形（shoe→shoes、supervise→supervises、dumpling→dumplings）。
+       定点去尾缀后比较（与 13 号脚本的 stem 同口径），避免生成端允许变形而校验端误杀 */
+    const norm = w => {
+      let s = w.toLowerCase().replace(/[^a-z]/g, ""), p;
+      do {
+        p = s;
+        s = s.replace(/(ies|ied)$/g, "y").replace(/(es|s|ed|ing)$/g, "").replace(/e$/g, "");
+      } while (s !== p);
+      return s;
+    };
     const tn = norm(term.replace(/[^A-Za-z]/g, ""));
-    if (tn.length >= 3) {
+    /* 词根 ≥3 可比；词根 2 字符时要求原词 ≥4 字母，避免短词过度归一造成误配 */
+    if (tn.length >= 3 || (tn.length >= 2 && term.replace(/[^A-Za-z]/g, "").length >= 4)) {
       return text.toLowerCase().split(/[^a-z]+/).some(w => w && norm(w) === tn);
     }
     return false;
