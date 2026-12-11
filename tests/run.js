@@ -795,6 +795,102 @@ t("自由模式开启后路径地图全部开放", () => {
 });
 /* （顶栏金币 pill 已在 Phase A 移除） */
 
+/* ==========================================================================
+   多邻国式题型交互：词义配对 / 点词组句（渲染层，经 Views.stageGrammar 分发）
+   ========================================================================== */
+console.log("\n■ 多邻国式题型交互");
+
+const matchItem = {
+  type: "match", point: "词义配对",
+  pairs: [
+    { t: "welcome", m: "欢迎" },
+    { t: "baseball", m: "棒球" },
+    { t: "watch", m: "手表；观看" },
+    { t: "notebook", m: "笔记本" }
+  ],
+  right: [2, 0, 3, 1]
+};
+const matchCtx = st => ({ label: "语法练习", idx: 0, total: 6, item: matchItem, match: st });
+
+t("配对题默认态：网格 + 操作提示 + 0/4 进度，无任何高亮", () => {
+  const html = Views.stageGrammar(matchCtx({ matched: {}, pickT: -1, wrong: null, wrongT: -1, last: null }), null);
+  eq(count(html, /class="match-cell(?![\w-])/g), 8, "4 行 × 2 格");
+  has(html, "点击左边的词，再点右边对应的释义");
+  has(html, "0 / 4");
+  eq(count(html, /match-cell matched/g) + count(html, /match-cell wrong/g) + count(html, /match-cell just/g), 0, "无 matched/wrong/just");
+  eq(count(html, /data-action="match-pick"/g), 8, "8 格全部可点");
+  notHas(html, "match-done", "未完成不应出现继续按钮");
+});
+
+t("配对题中途：刚配对双侧 just 高亮，计数按对显示（回归：同索引配对不再出现 0.5）", () => {
+  const html = Views.stageGrammar(matchCtx({ matched: { 0: true }, pickT: -1, wrong: null, wrongT: -1, last: { t: 0, m: 0 } }), null);
+  eq(count(html, /match-cell matched/g), 2, "一对两格 matched");
+  eq(count(html, /match-cell matched just/g), 2, "两格 just 高亮");
+  has(html, "1 / 4", "配 1 对显示 1/4");
+  eq(count(html, /data-action="match-pick"/g), 6, "只剩 6 格可点");
+});
+
+t("配对题配错：左选中格与右错格同时标红", () => {
+  const html = Views.stageGrammar(matchCtx({ matched: {}, pickT: 2, wrong: { side: "m", i: 1 }, wrongT: 2, last: null }), null);
+  eq(count(html, /match-cell[^"]*wrong/g), 2, "wrongT 左格 + wrong 右格");
+  eq(count(html, /match-cell[^"]*picked/g), 1, "左格复位前保持选中态");
+});
+
+t("配对题全部完成：完成反馈 + 继续按钮，格子不可再点", () => {
+  const html = Views.stageGrammar(matchCtx({ matched: { 0: true, 1: true, 2: true, 3: true }, pickT: -1, wrong: null, wrongT: -1, last: null }), null);
+  has(html, "全部配对成功");
+  has(html, 'data-action="match-done"');
+  notHas(html, "match-count", "完成后不再显示进度徽章");
+  notHas(html, "match-pick", "全部格子不可再点");
+});
+
+const orderItem = {
+  type: "order", point: "组句",
+  q: "这是你的棒球吗？是的。它是我的。",
+  words: ["Is", "this", "your", "baseball?"],
+  answer: ["Is", "this", "your", "baseball?"],
+  answerText: "Is this your baseball?"
+};
+const orderCtx = st => ({ label: "语法练习", idx: 4, total: 6, item: orderItem, order: st });
+
+t("组句题默认态：空槽占位提示 + 检查按钮禁用", () => {
+  const html = Views.stageGrammar(orderCtx({ picked: [], fb: null }), null);
+  has(html, "order-empty", "空槽占位元素");
+  has(html, "按顺序点击下方词块");
+  eq(count(html, /class="order-chip(?![\w-])/g), 4, "pool 4 词块");
+  notHas(html, "order-chip picked", "尚无词块入槽");
+  ok(/data-action="order-check"[^>]* disabled/.test(html), "未点满时检查按钮 disabled");
+});
+
+t("组句题已拾词：picked 词块带退回提示，检查按钮可用", () => {
+  const html = Views.stageGrammar(orderCtx({ picked: [1, 0, 2, 3], fb: null }), null);
+  eq(count(html, /order-chip picked/g), 4);
+  eq(count(html, /title="点一下退回"/g), 4);
+  eq(count(html, /data-action="order-unpick"/g), 4);
+  eq(count(html, /order-slot ghost/g), 4, "pool 词位以 ghost 保留，布局不跳动");
+  ok(!/data-action="order-check"[^>]* disabled/.test(html), "词块点满后检查可用");
+  notHas(html, "order-empty", "有词块后无占位");
+});
+
+t("组句题反馈（答错）：词槽保留 + 逐词标绿/红 + 正确语序", () => {
+  const html = Views.stageGrammar(orderCtx({ picked: [1, 0, 2, 3], fb: { correct: false, isLast: false } }), null);
+  has(html, "order-slots done", "反馈时词槽保留原位");
+  eq(count(html, /order-chip good/g), 2, "位置正确的词块标绿");
+  eq(count(html, /order-chip bad/g), 2, "位置错误的词块标红");
+  has(html, "正确语序");
+  has(html, "Is this your baseball?", "反馈含完整原句");
+  eq(count(html, /data-action="continue"/g), 1);
+  notHas(html, "order-check", "反馈态不应再有检查按钮");
+});
+
+t("组句题反馈（答对）：全部标绿 + 句子正确 + 末题文案", () => {
+  const html = Views.stageGrammar(orderCtx({ picked: [0, 1, 2, 3], fb: { correct: true, isLast: true } }), null);
+  eq(count(html, /order-chip good/g), 4);
+  eq(count(html, /order-chip bad/g), 0);
+  has(html, "句子正确");
+  has(html, "完成本组", "最后一题按钮文案");
+});
+
 /* ---------------- 汇总 ---------------- */
 console.log("\n========================================");
 console.log("通过 " + pass + " / " + (pass + fail));
